@@ -82,7 +82,7 @@ class IAGCoreV1Tests(unittest.TestCase):
         result = run_review(self.valid_proposal(), audit_path=self.audit,
                             agents=[BadAgent(r) for r in ROLES])
         self.assertEqual(result.status, "HUMAN_REVIEW_REQUIRED")
-        self.assertTrue(any("binding mismatch" in x for x in result.escalation_reasons))
+        self.assertTrue(any("failed validation or analysis" in x for x in result.escalation_reasons))
     def test_timeout_escalates(self):
         import time
         class SlowAgent(DeterministicDemoAgent):
