@@ -27,3 +27,7 @@ Organizations and AI tool providers are invited to nominate a human contact, pub
 
 ## Licensing boundary
 The repository's root `LICENSE` covers documentation and non-software content only. A separate MIT notice currently covers only `constitutional_guard/**` and `tests/test_constitutional_guard.py`. Other software source files are not thereby licensed for redistribution. Before publishing a full-repository mirror, obtain or define an explicit license for those files and preserve all third-party notices.
+
+
+## Current automated snapshot
+A monthly GitHub Actions workflow creates a source archive, commit identifier, and SHA-256 checksum, retaining the artifact for 90 days. This is a convenience snapshot on the same hosting provider, not an independent off-site backup or a permanent archive. A separately administered mirror and restoration test are still outstanding.
