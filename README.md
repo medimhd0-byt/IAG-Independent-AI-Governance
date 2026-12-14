@@ -59,6 +59,7 @@ python -m unittest discover -s tests -v
 - [Project Charter](docs/project-charter-en.md)
 - [Constitutional Draft](docs/constitution/constitution-en.md)
 - [Economic Equality and Public Service Charter](docs/economic-equality-charter-en.md)
+- [Fair Resource Allocation Framework](docs/resource-allocation-framework-en.md)
 - [Technical Charter](docs/technical-charter-en.md)
 - [Oversight and Accountability Charter](docs/accountability-charter-en.md)
 - [Public Procurement Pilot Plan](docs/pilot-procurement-transparency-en.md)
