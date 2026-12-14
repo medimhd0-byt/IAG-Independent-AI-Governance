@@ -37,6 +37,8 @@ def verify_audit(path: str = "data/audit.jsonl") -> dict[str, Any]:
                 record = json.loads(line)
             except json.JSONDecodeError:
                 return {"valid": False, "entries": entries, "error": f"Invalid JSON on line {line_number}."}
+            if not isinstance(record, dict):
+                return {"valid": False, "entries": entries, "error": f"Audit record on line {line_number} is not a JSON object."}
             if record.get("previous_hash") != previous_hash:
                 return {"valid": False, "entries": entries, "error": f"Broken chain link on line {line_number}."}
             expected = _record_hash(record)
