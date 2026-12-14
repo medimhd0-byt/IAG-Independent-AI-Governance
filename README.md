@@ -22,7 +22,7 @@ A single global governance framework composed of multiple independent AI systems
 - No delegation of lethal decisions to autonomous systems without an appropriate legal basis and institutional and human oversight.
 - Fair distribution of the benefits of automation and protection for workers and future generations.
 
-## Proposed constitutional layers
+## Current governance and prototype status\n\nThe English constitutional draft is at 0.2. The Arabic constitutional translation remains at 0.1 and requires synchronization and independent legal-language review. The prototype ruleset is versioned separately from the constitutional draft; software checks are not a complete constitutional interpretation.\n\n## Proposed constitutional layers
 
 1. **Immutable fundamental principles:** cannot be amended, suspended, or repealed.
 2. **Structural constitutional rules:** may be improved only if fundamental principles remain intact.
@@ -36,7 +36,7 @@ Study a narrowly scoped public-procurement transparency pilot using lawful, open
 
 - [Local interactive interface](docs/ui-guide-en.md) — run the Streamlit interface with `streamlit run app.py`.
 
-- [IAG Core](IAG-CORE.md) — local Python simulation of multi-role review, constitutional guardrails, and audit logging.
+- [IAG Core 0.3](IAG-CORE.md) — local Python simulation with versioned rule IDs, reviewer disagreement escalation, and hash-chained audit verification.
 - [Prototype Architecture](docs/architecture-en.md) — components, trust boundaries, and future work.
 - [Testing and Validation](docs/testing-en.md) — local and automated test instructions.
 
