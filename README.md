@@ -22,7 +22,7 @@ A single global governance framework composed of multiple independent AI systems
 - No delegation of lethal decisions to autonomous systems without an appropriate legal basis and institutional and human oversight.
 - Fair distribution of the benefits of automation and protection for workers and future generations.
 
-## Current governance and prototype status\n\nThe English constitutional draft is at 0.2. The Arabic constitutional translation remains at 0.1 and requires synchronization and independent legal-language review. The prototype ruleset is versioned separately from the constitutional draft; software checks are not a complete constitutional interpretation.\n\n## Proposed constitutional layers
+## Current governance and prototype status\n\nBoth English and Arabic constitutional drafts are now at 0.2. The Arabic text still requires independent legal-language review. The prototype ruleset is versioned separately from the constitutional draft; software checks are not a complete constitutional interpretation.\n\n## Proposed constitutional layers
 
 1. **Immutable fundamental principles:** cannot be amended, suspended, or repealed.
 2. **Structural constitutional rules:** may be improved only if fundamental principles remain intact.
