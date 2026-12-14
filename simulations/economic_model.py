@@ -173,6 +173,7 @@ def simulate(
     base_supply_ratio: float = 0.92,
     shocks: Sequence[Shock] = (),
     policies: Sequence[str] = ("iag", "equal", "wealth"),
+    minimum_coverage_floor: float = 0.5,
 ) -> Dict[str, object]:
     if months < 1:
         raise ValueError("Months must be positive")
@@ -192,7 +193,10 @@ def simulate(
             resource_rows = {}
             person_coverages = {p.person_id: [] for p in people}
             for resource in RESOURCES:
-                allocation = _weighted_fair_allocation(people, resource, supply[resource], policy)
+                allocation = _weighted_fair_allocation(
+                    people, resource, supply[resource], policy,
+                    minimum_coverage_floor=minimum_coverage_floor,
+                )
                 demand = sum(p.needs[resource] for p in people)
                 delivered = sum(allocation.values())
                 coverage = delivered / demand if demand else 1.0
@@ -235,6 +239,7 @@ def simulate(
         "population_size": population_size,
         "months": months,
         "base_supply_ratio": base_supply_ratio,
+        "minimum_coverage_floor": minimum_coverage_floor,
         "policies": list(policies),
         "shocks": [
             {"start_month": s.start_month, "end_month": s.end_month,
