@@ -1,10 +1,10 @@
 # IAG Constitution — Foundational Draft
-**Version 0.2 | December 2026**
+**Version 0.3 | December 2026**
 
 > Research and policy-design proposal for public discussion. This is not an operative constitution, a treaty, legal advice, or a mandate to exercise public authority. It requires independent legal, human-rights, democratic-legitimacy, and technical review.
 
 ## Preamble
-We affirm the equal dignity, freedom, and rights of every person. We recognize that artificial intelligence can support public reasoning and administration, but can also concentrate power, reproduce discrimination, enable surveillance, and make errors at scale. This framework therefore places technology under law, rights, public legitimacy, independent oversight, and effective remedies.
+We affirm the equal dignity, freedom, and rights of every person. We reject social hierarchies that treat wealth, office, occupation, origin, or influence as measures of human worth. We recognize that artificial intelligence can support public reasoning and administration, but can also concentrate power, reproduce discrimination, enable surveillance, and make errors at scale. This framework therefore places technology under law, rights, public legitimacy, independent oversight, and effective remedies.
 
 ## Part I — Constitutional supremacy and public legitimacy
 1. **Human dignity and fundamental rights are the purpose and outer limit of the system.** Administrative efficiency, economic growth, security claims, majority preference, and technical capability cannot by themselves justify violating them.
@@ -14,8 +14,8 @@ We affirm the equal dignity, freedom, and rights of every person. We recognize t
 5. Every power must have a defined legal basis, purpose, scope, duration, responsible institution, review path, and termination condition.
 
 ## Part II — Entrenched fundamental guarantees
-6. Equal human dignity, equality before the law, non-discrimination, freedom of conscience and expression, personal liberty, privacy, due process, and access to an effective remedy are foundational guarantees.
-7. Discrimination based on race, colour, sex, language, religion, origin, disability, political or other opinion, property, birth, social status, or comparable protected grounds is prohibited. Differential treatment requires a lawful, legitimate, necessary, proportionate, evidence-based justification and independent review.
+6. Equal human dignity, equality before the law, non-discrimination, freedom of conscience and expression, personal liberty, privacy, due process, and access to an effective remedy are foundational guarantees. No person's inherent worth, basic rights, or claim to equal civic respect may be ranked by wealth, income, property, occupation, office, education, origin, social status, or proximity to power.
+7. Discrimination based on race, colour, sex, language, religion, origin, disability, political or other opinion, property, birth, social status, or comparable protected grounds is prohibited. Unequal treatment requires a lawful, legitimate, necessary, proportionate, evidence-based justification and independent review; inherited, purchased, or status-based superiority is never a legitimate justification.
 8. Personal data may be processed only on a lawful basis, for a specified legitimate purpose, with necessity, proportionality, minimization, security, retention limits, and rights of access, correction, and challenge.
 9. No person may be subject to secret law or an undisclosed material rule. People affected by a consequential decision must receive accessible notice and meaningful reasons, subject only to narrow, lawful, reviewable limits.
 10. Everyone has the right to challenge a consequential decision before an independent human institution, obtain a timely and reasoned review, and receive an effective remedy where a violation occurred.
@@ -59,9 +59,9 @@ We affirm the equal dignity, freedom, and rights of every person. We recognize t
 38. Public infrastructure must assess energy, water, material, labour, and environmental impacts across its lifecycle.
 
 ## Part VIII — Economic and social guarantees
-39. The framework supports a mixed economy in which markets, cooperatives, public services, and public ownership may coexist under fair competition and democratic law.
-40. Automation gains should be shared fairly. Public policy should support workers through transition, education, social protection, bargaining rights, and access to the benefits of productivity.
-41. Public resources and procurement must be managed transparently, fairly, sustainably, and with safeguards against conflicts of interest and concentration of economic power.
+39. Every person is entitled to equal civic standing and fair access, without discrimination, to essential services and the basic conditions of a dignified life. Wealth, ownership, office, or influence must not purchase superior legal rights, political weight, preferential justice, or control over public institutions.
+40. Economic arrangements must prevent domination and extreme concentration of power, protect workers and communities, and distribute the gains and burdens of automation fairly. Public policy may support diverse forms of ownership and production, including public, cooperative, community, and private activity, provided they operate under democratic law, fair rules, and human-rights guarantees. No economic model is presumed proven by this draft.
+41. Public responsibilities are duties of service, not ranks of human worth. Public offices and delegated roles must have defined powers, transparent selection, limited terms where appropriate, conflict-of-interest safeguards, public accountability, and accessible routes for challenge and removal. No officeholder may claim permanent, hereditary, purchased, or unreviewable authority. The design of non-monetary resource allocation and any transition beyond money-based systems remains an open research question, subject to feasibility, freedom, fairness, and democratic approval.
 
 ## Part IX — Implementation and limits
 42. Any implementation must proceed through lawful, narrow, reversible pilots with public notice, independent evaluation, measurable stop conditions, and accessible complaints.
@@ -74,7 +74,8 @@ We affirm the equal dignity, freedom, and rights of every person. We recognize t
 - How should global representation, local autonomy, minority protections, and subsidiarity be balanced?
 - How are independent adjudicators appointed, removed, funded, and held accountable without political or technical capture?
 - What is the precise boundary between AI-supported administration and impermissible automated public authority?
-- Which guarantees require stronger non-derogable protection under international human-rights law?
+- What practical, rights-respecting mechanisms could ensure fair access to scarce resources and prevent wealth from capturing political influence?
+- Could any non-monetary or post-monetary economic arrangement work at scale while preserving personal freedom, pluralism, incentives, privacy, and democratic control?
 
 ## Status
 This is a research draft. It has not been ratified, legally reviewed, translated through independent legal review, or tested in an operational institution. Its articles are proposals, not enforceable law.
