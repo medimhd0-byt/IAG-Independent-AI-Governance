@@ -23,6 +23,10 @@ This roadmap tracks a research project. Completing a document or software task d
 - [x] Hash-chained local audit records with integrity verification.
 - [ ] Evidence provenance and quality metadata.
 - [ ] Adversarial testing, correlated-failure tests, and reviewer manipulation tests.
+- [x] Add a versioned constitutional text-screening gate with explicit outcomes and reason codes.
+- [x] Add privacy-minimizing proposal fingerprints and a tamper-evident, hash-chained audit log.
+- [x] Add focused unit tests for explicit conflicts, ambiguity, evidence gaps, rights conflicts, emergency measures, AI-only approval, and audit tampering.
+- [x] Add a dedicated GitHub Actions constitutional-gate test workflow; branch-protection enforcement still requires repository-owner configuration.
 - [ ] Run and verify the full CI workflow; do not infer success from a queued run.
 - [x] Publish a limited, versioned constitutional text-screening prototype with bilingual documentation and unit-test cases; independent legal validation remains open.
 - [ ] Add a human-readable audit verification view to the interface.
@@ -46,6 +50,7 @@ This roadmap tracks a research project. Completing a document or software task d
 
 ## Phase 4 — Research and validation
 - [x] Publish bilingual open-collaboration and project-continuity guidance, including voluntary AI participation and license-compliant mirrors.
+- [x] Add a scheduled source snapshot workflow with checksums and 90-day GitHub Actions artifact retention; independent external mirrors remain to be established.
 - [ ] Invite independent voluntary contributors and AI-assisted research teams through public, issue-linked workstreams.
 - [x] Build and test a reproducible multi-seed sensitivity-analysis runner; publishing interpreted scenario results remains open.
 - [ ] Add supply-chain, household, storage, production, and recovery dynamics to the economic simulator.
