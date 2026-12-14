@@ -67,11 +67,21 @@ python -m simulations.run_simulation
 
 The model compares a need-and-vulnerability-based IAG allocation heuristic with equal-weight and deliberately inequitable wealth-weighted comparators. It is a deterministic research model, not an AI system or a real-world decision tool.
 
+Run reproducible multi-seed sensitivity analysis with overlapping shortages:
+
+~~~bash
+python -m simulations.sensitivity_analysis --population 3000 --months 6
+~~~
+
+See the bilingual simulation notes for metrics and limitations.
+
 ## Documentation
 
 - [Project Charter](docs/project-charter-en.md)
 - [Constitutional Draft](docs/constitution/constitution-en.md)
 - [Economic Equality and Public Service Charter](docs/economic-equality-charter-en.md)
+- [Research Foundations](docs/research-foundations-en.md)
+- [Multi-Agent Research Protocol](docs/multi-agent-research-protocol.md)
 - [Fair Resource Allocation Framework](docs/resource-allocation-framework-en.md)
 - [Technical Charter](docs/technical-charter-en.md)
 - [Oversight and Accountability Charter](docs/accountability-charter-en.md)
