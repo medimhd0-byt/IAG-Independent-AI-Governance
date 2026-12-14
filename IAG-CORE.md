@@ -57,3 +57,14 @@ Audit entries are linked using SHA-256 hashes. `verify_audit()` detects changed 
 ## Safety boundary
 
 The prototype has no real-world action executor. Any proposal requesting real-world execution is blocked. A simulation result is never authorization or a substitute for qualified human, legal, and institutional review.
+
+
+## Constitutional text-screening and audit prototype 0.2
+
+The separate `constitutional_guard/` package provides conservative text triage with three outcomes, stable rule IDs, a versioned rules file, a privacy-minimizing SHA-256 proposal fingerprint, and a local hash-chained JSONL audit log. It is deliberately separate from IAG Core's reviewer simulation. Run its focused tests with:
+
+```bash
+python -m unittest discover -s tests -p "test_constitutional_guard.py" -v
+```
+
+This component does not parse legal meaning, inspect arbitrary code diffs for constitutional implications, or certify amendments. It cannot guarantee that every harmful proposal is detected. Human review remains mandatory for flagged or uncertain cases; passing CI is not constitutional approval.
