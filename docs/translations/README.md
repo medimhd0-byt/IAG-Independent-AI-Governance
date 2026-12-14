@@ -23,6 +23,18 @@ IAG is an open research project exploring rights-based, accountable governance s
 - [اردو — Urdu](overview-ur.md)
 - [Kiswahili — Swahili](overview-sw.md)
 
+## Core governance glossaries
+
+The first terminology set is available in English, Arabic, French, German, and Spanish:
+
+- [English glossary](../glossary-en.md)
+- [المسرد العربي](../glossary-ar.md)
+- [Glossaire français](../glossary-fr.md)
+- [Deutsches Glossar](../glossary-de.md)
+- [Glosario español](../glossary-es.md)
+
+These glossaries are working drafts. They define recurring terms such as human oversight, accountability, effective remedy, baseline needs, vulnerability, and auditability. They do not replace qualified legal or domain review.
+
 ## Translation status
 
-These are introductory translation drafts. They are not full translations of the constitution, technical specifications, or all research documents. Human native-language and domain review is required before high-impact use. See the [Language and Translation Policy](../language-policy.md).
+The project overviews are introductory translation drafts, not full translations of the constitution, technical specifications, or all research documents. Human native-language and domain review is required before high-impact use. See the [Language and Translation Policy](../language-policy.md).
