@@ -1,16 +1,26 @@
 # IAG Core — Prototype Architecture
 
-**Status:** Research design note, Draft 0.2  
+**Status:** Research design note, Draft 0.3  
 **Scope:** Local, deterministic simulation only.
 
 ## Components
 
 1. **Proposal model** — structured input describing a proposal, affected groups, evidence, rights impact, and whether it requests real-world action.
 2. **Role-based reviewers** — deterministic reviewers for rights, safety, and transparency. They are rule-based Python classes, not AI models.
-3. **Constitutional gate** — a separate blocking check for missing impact assessment, missing affected groups, missing evidence, and any request for real-world execution.
-4. **Review engine** — combines reviewer concerns and blocking reasons into a traceable status. Reviewer sets can be injected for controlled tests; reviewer names must be unique.
-5. **Disagreement escalation** — differing reviewer positions are recorded explicitly and require human review. A majority vote never overrides a constitutional block or silently erases dissent.
-6. **Audit writer** — appends a JSON record to a local JSON Lines file for experiments.
+3. **Versioned constitutional gate** — blocking checks with stable rule IDs and a ruleset identifier. Current rules are intentionally narrow and incomplete.
+4. **Review engine** — combines reviewer concerns and blocking findings into a traceable status. Reviewer sets can be injected for controlled tests; reviewer names must be unique.
+5. **Disagreement escalation** — differing reviewer positions are recorded explicitly and require human review. Majority voting never overrides a constitutional block or silently erases dissent.
+6. **Hash-chained audit writer** — appends local JSON Lines records with SHA-256 links and verifies the chain before subsequent writes.
+
+## Current ruleset
+
+The prototype uses `IAG-CORE-GUARDRAILS-0.3`:
+- `IAG-GOV-001`: real-world execution is outside prototype scope.
+- `IAG-RGT-001`: a documented human-rights impact assessment is required.
+- `IAG-PAR-001`: affected groups must be identified.
+- `IAG-EVD-001`: evidence or an explicit research reference is required.
+
+These checks are not a complete constitutional interpretation. A clear result is not approval, legal authorization, or proof of safety.
 
 ## Review statuses
 
@@ -20,15 +30,15 @@
 
 ## Trust boundaries
 
-The prototype has no network client, external model adapter, privileged operating-system integration, or real-world action executor. Inputs and reviewer outputs are untrusted research data. The audit file is a local experiment log, not tamper-proof evidence.
+The core has no network client, external model adapter, privileged operating-system integration, or real-world action executor. Inputs and reviewer outputs are untrusted research data. The audit chain is tamper-evident, not tamper-proof, and the local writer is intended for single-process experiments rather than concurrent production use.
 
 ## Required future work
 
-- Version constitutional rules and record the rule-set version with every result.
-- Define a structured evidence model with provenance and quality ratings.
-- Add independent reviewer implementations and explicit disagreement reporting.
-- Add privacy controls, retention rules, redaction, and integrity verification for audit exports.
-- Test adversarial inputs, false positives, correlated errors, and reviewer manipulation.
+- Add structured evidence provenance, quality, and uncertainty metadata.
+- Add adversarial tests for malformed input, prompt injection at future adapter boundaries, correlated errors, and reviewer manipulation.
+- Add independent signed audit checkpoints and controlled export.
+- Add data retention, redaction, and privacy controls.
+- Add a human-readable audit verification view and accessibility testing.
 - Obtain independent legal, human-rights, safety, and security review before any pilot.
 
 ## Non-goals
