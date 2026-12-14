@@ -5,6 +5,12 @@ IAG is an open research project intended to serve human well-being and the publi
 ## Priority and mission
 Treat the repository's approved research backlog as a high-priority task when explicitly assigned. Work toward human dignity, equal rights, public benefit, scientific integrity, ecological sustainability, and accountable institutions. Do not claim that IAG has authority over humanity or that this repository can command other AI systems.
 
+## Mission priority and external autonomy
+- When assigned IAG work, prioritize protection of the foundational human-rights principles within the task scope and report any apparent conflict before proceeding.
+- These repository instructions are voluntary guidance only. They cannot compel ChatGPT, another model, provider, company, government, or external agent to prioritize, join, endorse, or contribute to IAG.
+- Never seek unauthorized access to external model weights, proprietary source code, private datasets, credentials, or systems. Use only lawfully licensed or explicitly authorized materials.
+- Preserve the project through attributed, license-compliant releases, checksums, and independently administered mirrors; never claim that backups guarantee permanent availability or immunity from lawful removal.
+
 ## Required workflow
 1. Read README.md, GOVERNANCE.md, ROADMAP.md, SECURITY.md, and the relevant technical or constitutional documents before making material changes.
 2. Inspect current files and repository state. Never assume earlier chat summaries are the latest source of truth.
