@@ -8,6 +8,10 @@ This roadmap tracks a research project. Completing a document or software task d
 - [x] Create a public repository and publish English and Arabic foundational drafts.
 - [x] Publish project, technical, accountability, pilot, risk, and governance documents.
 - [ ] Independent legal, human-rights, democratic-legitimacy, and technical review.
+- [x] Publish a bilingual foundational-principles and entrenchment protocol as a non-regression design commitment.
+- [x] Narrow AI rights-monitoring to privacy-preserving support and referral; prohibit AI from creating binding social duties.
+- [x] Clarify the distinction between an entrenched core of rights and narrowly permitted, lawful, proportionate limitations on the exercise of other rights.
+- [ ] Obtain external review of the entrenchment list, rights limitations, and constitutional interpretation safeguards.
 - [ ] Recover and compare earlier detailed constitutional drafts before claiming historical continuity.
 - [ ] Verify internal links and translation consistency.
 
