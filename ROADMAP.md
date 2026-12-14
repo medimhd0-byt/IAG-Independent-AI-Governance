@@ -22,7 +22,9 @@ This roadmap tracks a research project. Completing a document or software task d
 - [x] Stable constitutional rule identifiers and ruleset version in review output.
 - [x] Hash-chained local audit records with integrity verification.
 - [ ] Evidence provenance and quality metadata.
+- [x] Add a structured, human-rated constitutional risk triage prototype with unknown-risk escalation and non-compensatory red-line routing; independent validation remains open.
 - [ ] Adversarial testing, correlated-failure tests, and reviewer manipulation tests.
+- [ ] Validate risk dimensions, scoring thresholds, red-line definitions, and inter-reviewer consistency with independent experts and affected communities.
 - [x] Add a versioned constitutional text-screening gate with explicit outcomes and reason codes.
 - [x] Add privacy-minimizing proposal fingerprints and a tamper-evident, hash-chained audit log.
 - [x] Add focused unit tests for explicit conflicts, ambiguity, evidence gaps, rights conflicts, emergency measures, AI-only approval, and audit tampering.
