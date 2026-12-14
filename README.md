@@ -45,7 +45,12 @@ Study a narrowly scoped public-procurement transparency pilot using lawful, open
 - [Constitutional gate and auditable screening — English](docs/constitutional-screening-en.md)
 - [بوابة الفرز الدستوري وسجل التدقيق — العربية](docs/constitutional-screening-ar.md)
 - [Local interactive interface](docs/ui-guide-en.md) — run the Streamlit interface with `streamlit run app.py`.
-- [IAG Core 0.3](IAG-CORE.md) — local Python simulation with versioned rule IDs, reviewer disagreement escalation, and hash-chained audit verification.
+- [IAG Core 0.3](IAG-CORE.md) — existing local Python simulation with versioned rule IDs, reviewer disagreement escalation, and hash-chained audit verification.
+- [IAG Core v1 Technical Specification — English](docs/iag-core-v1-technical-spec-en.md)
+- [المواصفات التقنية لـ IAG Core v1 — العربية](docs/iag-core-v1-technical-spec-ar.md)
+- [IAG Core v1 Research Package](iag_core_v1/) — deterministic role fixtures, conservative orchestration, constitutional triage integration, human-review event recording, and a local audit ledger.
+- [International Research Invitation](docs/international-research-invitation-en.md)
+- [Legal and Organizational Readiness Plan](docs/legal-and-organizational-readiness-plan-en.md)
 - [Prototype Architecture](docs/architecture-en.md) — components, trust boundaries, and future work.
 - [Testing and Validation](docs/testing-en.md) — local and automated test instructions.
 
@@ -53,6 +58,7 @@ Run locally with Python 3.10+:
 
 ```bash
 python -m examples.demo
+python -m examples.iag_core_v1_demo
 python -m unittest discover -s tests -v
 ```
 
@@ -76,6 +82,8 @@ python -m simulations.sensitivity_analysis --population 3000 --months 6
 ~~~
 
 See the bilingual simulation notes for metrics and limitations.
+
+The IAG Core v1 deterministic demonstration is a separate research package. Its demo adapters are transparent test fixtures, not autonomous AI agents. Run the optional read-only review console with `streamlit run iag_core_v1/dashboard.py` after installing the optional Streamlit dependency. See the v1 specification for safety invariants and release gates.
 
 ## Documentation
 
