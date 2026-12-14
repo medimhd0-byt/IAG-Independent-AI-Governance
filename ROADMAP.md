@@ -1,27 +1,28 @@
-# خارطة طريق IAG
+# IAG Roadmap
 
-## المرحلة 1 — التأسيس الوثائقي
-- [x] إنشاء مستودع عام.
-- [x] وضع مسودة تأسيسية أولية للدستور.
-- [x] وضع مسودات الميثاق التقني والمساءلة والخطة التجريبية.
-- [ ] مراجعة النصوص وتوحيد المصطلحات والترقيم.
-- [ ] استرجاع ومقارنة أي مسودة سابقة مفصلة قبل اعتماد إصدار جديد.
+## Phase 1 — Documentation
+- [x] Create a public repository.
+- [x] Publish a foundational constitutional draft.
+- [x] Publish draft technical, accountability, and pilot charters.
+- [x] Add English-language working documents.
+- [ ] Review the texts and harmonize terminology and numbering.
+- [ ] Recover and compare any earlier detailed draft before adopting a new edition.
 
-## المرحلة 2 — البحث والتحقق
-- [ ] مراجعة قانونية وحقوقية مقارنة.
-- [ ] مراجعة مستقلة لمخاطر الحوكمة الخوارزمية.
-- [ ] إعداد سجل للمخاطر والافتراضات والمسائل المفتوحة.
-- [ ] نشر ترجمة إنجليزية مطابقة للمحتوى العربي.
+## Phase 2 — Research and validation
+- [ ] Conduct comparative legal and human-rights review.
+- [ ] Commission independent review of algorithmic-governance risks.
+- [ ] Prepare a register of risks, assumptions, and open questions.
+- [ ] Review consistency between English and Arabic versions.
 
-## المرحلة 3 — تصميم نموذج تجريبي محدود
-- [ ] تحديد مصدر بيانات مشتريات عامة مفتوح ومناسب.
-- [ ] بناء نموذج تحليل مخاطر للبحث فقط.
-- [ ] وضع آلية تدقيق واعتراض وتصحيح.
-- [ ] اختبار الخصوصية والأمن والانحياز.
+## Phase 3 — Design a limited pilot
+- [ ] Identify a suitable open public-procurement dataset.
+- [ ] Build a research-only risk-analysis prototype.
+- [ ] Design audit, objection, and correction mechanisms.
+- [ ] Test privacy, security, and bias.
 
-## المرحلة 4 — التقييم
-- [ ] نشر النتائج والقيود ومعدل الأخطاء.
-- [ ] مراجعة مجتمعية مستقلة.
-- [ ] اتخاذ قرار موثق بالتعديل أو الإيقاف أو التوسع.
+## Phase 4 — Evaluation
+- [ ] Publish results, limitations, and error rates.
+- [ ] Conduct independent public review.
+- [ ] Make a documented decision to revise, stop, or expand.
 
-**قاعدة حاكمة:** لا تنتقل المبادرة إلى صلاحيات حكومية فعلية اعتمادًا على نجاح تقني وحده؛ يلزم أساس قانوني وضمانات حقوقية ومساءلة مستقلة وموافقة عامة مشروعة.
+**Governing rule:** No move to actual governmental authority may be justified by technical success alone. A lawful basis, rights safeguards, independent accountability, and legitimate public consent are required.
