@@ -73,7 +73,7 @@ if submitted:
     try:
         audit_path = append_audit(result)
         st.session_state["audit_path"] = str(audit_path)
-    except OSError as exc:
+    except (OSError, ValueError) as exc:
         st.error(f"Could not write the local audit log: {exc}")
 
 result_data = st.session_state.get("last_result")
