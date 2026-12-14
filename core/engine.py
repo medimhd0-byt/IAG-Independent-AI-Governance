@@ -2,7 +2,7 @@
 from collections.abc import Sequence
 
 from .agents import ReviewAgent, default_agents
-from .constitution import constitutional_check
+from .constitution import RULESET_ID, constitutional_findings
 from .models import Proposal, ReviewResult
 
 
@@ -12,8 +12,8 @@ def review(
 ) -> ReviewResult:
     """Review a proposal; disagreement always escalates to human review.
 
-    Injected agents are useful for controlled tests and future adapters. They
-    cannot authorize actions: the constitutional gate remains mandatory.
+    Reviewer adapters cannot authorize actions. The versioned constitutional
+    blocking gate remains mandatory and is evaluated independently of reviewers.
     """
     reviewers = list(default_agents() if agents is None else agents)
     if not reviewers:
@@ -23,7 +23,7 @@ def review(
         raise ValueError("Reviewer names must be unique.")
 
     assessments = [agent.assess(proposal) for agent in reviewers]
-    blocking = constitutional_check(proposal)
+    findings = constitutional_findings(proposal)
     agent_concerns = [
         f"{assessment.agent}: {concern}"
         for assessment in assessments
@@ -31,11 +31,11 @@ def review(
     ]
     positions = {assessment.position for assessment in assessments}
     disagreement = len(positions) > 1
-    reasons = blocking + agent_concerns
+    reasons = [finding["message"] for finding in findings] + agent_concerns
     if disagreement:
         reasons.append("Reviewers disagree; independent human review is required.")
 
-    status = "REJECTED_BY_GUARDRAILS" if blocking else (
+    status = "REJECTED_BY_GUARDRAILS" if findings else (
         "REQUIRES_HUMAN_REVIEW" if reasons else "SIMULATION_CLEAR_NOT_APPROVAL"
     )
     return ReviewResult(
@@ -44,4 +44,6 @@ def review(
         reasons,
         assessments,
         disagreement=disagreement,
+        ruleset_id=RULESET_ID,
+        rule_findings=findings,
     )
