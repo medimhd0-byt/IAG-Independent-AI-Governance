@@ -35,7 +35,7 @@ class RiskAssessment:
     reasons: list
     limitations: str = (
         "Triage aid only. Ratings are human-supplied and may be biased or incomplete. "
-        "This output is not legal interpretation, approval, certification, or authorization."
+        "This output is not legal interpretation. It is not approval, certification, or authorization."
     )
 
     def to_dict(self):
