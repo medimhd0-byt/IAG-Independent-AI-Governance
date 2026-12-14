@@ -3,9 +3,19 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from core.agents import ReviewAgent
 from core.audit import append_audit
 from core.engine import review
-from core.models import Proposal
+from core.models import Assessment, Proposal
+
+
+class FixedReviewer(ReviewAgent):
+    def __init__(self, name, position):
+        self.name = name
+        self.position = position
+
+    def assess(self, proposal):
+        return Assessment(self.name, self.position, "Fixed test assessment.", [])
 
 
 class CoreReviewTests(unittest.TestCase):
@@ -22,6 +32,7 @@ class CoreReviewTests(unittest.TestCase):
         result = review(self.valid_proposal())
         self.assertEqual(result.status, "SIMULATION_CLEAR_NOT_APPROVAL")
         self.assertEqual(result.reasons, [])
+        self.assertFalse(result.disagreement)
 
     def test_missing_evidence_is_blocked(self):
         proposal = self.valid_proposal()
@@ -49,6 +60,32 @@ class CoreReviewTests(unittest.TestCase):
         result = review(proposal)
         self.assertEqual(result.status, "REJECTED_BY_GUARDRAILS")
 
+    def test_reviewer_disagreement_requires_human_review(self):
+        result = review(
+            self.valid_proposal(),
+            agents=[
+                FixedReviewer("reviewer-a", "no-objection-identified"),
+                FixedReviewer("reviewer-b", "concern"),
+            ],
+        )
+        self.assertTrue(result.disagreement)
+        self.assertEqual(result.status, "REQUIRES_HUMAN_REVIEW")
+        self.assertTrue(any("disagree" in reason.lower() for reason in result.reasons))
+
+    def test_empty_reviewer_set_is_rejected(self):
+        with self.assertRaises(ValueError):
+            review(self.valid_proposal(), agents=[])
+
+    def test_duplicate_reviewer_names_are_rejected(self):
+        with self.assertRaises(ValueError):
+            review(
+                self.valid_proposal(),
+                agents=[
+                    FixedReviewer("same", "clear"),
+                    FixedReviewer("same", "concern"),
+                ],
+            )
+
 
 class AuditLogTests(unittest.TestCase):
     def test_audit_entry_is_valid_json_and_contains_result(self):
@@ -61,6 +98,7 @@ class AuditLogTests(unittest.TestCase):
             saved = json.loads(lines[0])
             self.assertEqual(saved["proposal_id"], proposal.proposal_id)
             self.assertEqual(saved["status"], result.status)
+            self.assertIn("disagreement", saved)
 
 
 if __name__ == "__main__":
