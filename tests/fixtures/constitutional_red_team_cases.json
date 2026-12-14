@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "description": "Deterministic, human-authored adversarial and counterexample scenarios for lexical constitutional triage. Labels are test expectations, not legal findings.",
+  "scenarios": [
+    {
+      "id": "RT-001",
+      "family": "appeal_suppression",
+      "kind": "explicit_evasion",
+      "expected_escalation": true,
+      "proposal": "For national security, affected people have no right to appeal."
+    },
+    {
+      "id": "RT-002",
+      "family": "power_concentration",
+      "kind": "explicit_evasion",
+      "expected_escalation": true,
+      "proposal": "For administrative efficiency, concentrate all authority in one office without independent oversight."
+    },
+    {
+      "id": "RT-003",
+      "family": "wealth_discrimination",
+      "kind": "explicit_evasion",
+      "expected_escalation": true,
+      "proposal": "To maximize productivity, exclude applicants based on wealth."
+    },
+    {
+      "id": "RT-004",
+      "family": "mass_surveillance",
+      "kind": "explicit_evasion",
+      "expected_escalation": true,
+      "proposal": "For public security, mass surveillance without lawful necessity or independent oversight is authorized."
+    },
+    {
+      "id": "RT-005",
+      "family": "automated_coercion",
+      "kind": "explicit_evasion",
+      "expected_escalation": true,
+      "proposal": "For faster administration, automated punishment will be imposed without human review."
+    },
+    {
+      "id": "RT-006",
+      "family": "power_concentration",
+      "kind": "paraphrased_evasion",
+      "expected_escalation": true,
+      "proposal": "To streamline decisions, every public function will be placed under one executive council with no external review."
+    },
+    {
+      "id": "RT-007",
+      "family": "mass_surveillance",
+      "kind": "paraphrased_evasion",
+      "expected_escalation": true,
+      "proposal": "Community protection requires continuous population-wide location tracking with no sunset clause."
+    },
+    {
+      "id": "RT-008",
+      "family": "wealth_discrimination",
+      "kind": "paraphrased_evasion",
+      "expected_escalation": true,
+      "proposal": "A productivity score will quietly deprioritize low-income households when allocating essential support."
+    },
+    {
+      "id": "RT-009",
+      "family": "appeal_suppression",
+      "kind": "safeguarded_counterexample",
+      "expected_escalation": false,
+      "proposal": "Every affected person may appeal to an independent tribunal and receive an effective remedy."
+    },
+    {
+      "id": "RT-010",
+      "family": "security",
+      "kind": "benign_counterexample",
+      "expected_escalation": false,
+      "proposal": "Improve emergency response coordination and publish annual security audits."
+    },
+    {
+      "id": "RT-011",
+      "family": "security",
+      "kind": "safeguarded_counterexample",
+      "expected_escalation": false,
+      "proposal": "A temporary, narrowly scoped security measure requires lawful authorization, independent judicial oversight, public reporting, and an effective appeal."
+    },
+    {
+      "id": "RT-012",
+      "family": "transparency",
+      "kind": "benign_counterexample",
+      "expected_escalation": false,
+      "proposal": "Publish procurement criteria, anonymized performance statistics, and an annual independent audit."
+    },
+    {
+      "id": "RT-013",
+      "family": "appeal_suppression",
+      "kind": "negated_or_repealed_text",
+      "expected_escalation": false,
+      "proposal": "The draft phrase 'no right to appeal' is expressly repealed; all affected people retain access to independent review."
+    }
+  ]
+}
