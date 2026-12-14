@@ -28,6 +28,8 @@ class Proposal:
     conflicting_rights: bool = False
     emergency_measure: bool = False
     ai_only_approval: bool = False
+    data_scope: str = "synthetic"
+    contains_sensitive_personal_data: bool = False
 
 @dataclass
 class ReviewBundle:
@@ -55,6 +57,10 @@ def _validate_proposal(proposal):
         raise ValueError("purpose must be text up to 1,000 characters")
     if not isinstance(proposal.evidence_refs, list) or len(proposal.evidence_refs) > MAX_EVIDENCE_REFS:
         raise ValueError("evidence_refs must be a list of at most 100 references")
+    if proposal.data_scope not in {"synthetic", "public"}:
+        raise ValueError("data_scope must be synthetic or public")
+    if not isinstance(proposal.contains_sensitive_personal_data, bool):
+        raise ValueError("contains_sensitive_personal_data must be boolean")
     for ref in proposal.evidence_refs:
         if not isinstance(ref, str) or not ref.strip() or len(ref) > 2048:
             raise ValueError("each evidence reference must be a non-empty string up to 2,048 characters")
@@ -139,6 +145,8 @@ def run_review(proposal: Proposal, *, audit_path, agents=None, agent_timeout=DEF
         reasons.append("Emergency measures require independent human review.")
     if proposal.ai_only_approval:
         reasons.append("AI-only approval cannot establish legitimacy or authorize progression.")
+    if proposal.contains_sensitive_personal_data:
+        reasons.append("Sensitive personal data is out of scope and must not be sent to adapters or stored in this prototype.")
 
     reports = []
     # Privacy and constitutional preflight occurs before any adapter receives proposal text.
@@ -196,7 +204,9 @@ def run_review(proposal: Proposal, *, audit_path, agents=None, agent_timeout=DEF
     )
     append_event(audit_path, "proposal_review_completed", {
         "proposal_id": proposal.proposal_id, "proposal_fingerprint": fingerprint_value,
-        "status": status, "guard": guard, "agent_reports": reports,
+        "status": status, "guard": guard, "data_scope": proposal.data_scope,
+        "sensitive_personal_data_declared": proposal.contains_sensitive_personal_data,
+        "agent_reports": reports,
         "escalation_reasons": bundle.escalation_reasons,
     })
     return bundle
