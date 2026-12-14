@@ -1,0 +1,53 @@
+name: Signed constitutional checkpoints
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 1 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  checkpoint:
+    name: Build and attest repository checkpoint
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Create deterministic file-hash manifest
+        run: python scripts/create_checkpoint_manifest.py
+
+      - name: Generate SHA-256 checksum
+        run: sha256sum checkpoint-manifest.json > checkpoint-manifest.sha256
+
+      - name: Attest checkpoint manifest
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: checkpoint-manifest.json
+
+      - name: Upload checkpoint files
+        uses: actions/upload-artifact@v4
+        with:
+          name: signed-constitutional-checkpoint-${{ github.sha }}
+          path: |
+            checkpoint-manifest.json
+            checkpoint-manifest.sha256
+          if-no-files-found: error
+          retention-days: 90
