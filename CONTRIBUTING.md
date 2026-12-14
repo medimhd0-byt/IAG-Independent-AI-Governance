@@ -1,19 +1,19 @@
-# المساهمة في مشروع IAG
+# Contributing to IAG
 
-نرحب بالمساهمات البحثية والقانونية والتقنية والنقدية.
+Research, legal analysis, technical work, and critical feedback are welcome.
 
-## كيف تساهم؟
-1. افتح Issue لاقتراح تعديل أو الإبلاغ عن مشكلة.
-2. اشرح المشكلة والأثر المتوقع والمصدر أو الدليل إن وجد.
-3. اقترح نصًا بديلًا عند الإمكان.
-4. استخدم Pull Request للتعديلات المباشرة، مع توضيح سبب كل تغيير.
+## How to contribute
+1. Open an Issue to propose a change or report a problem.
+2. Explain the issue, its expected impact, and supporting sources or evidence where available.
+3. Suggest alternative wording when possible.
+4. Use a Pull Request for direct changes and explain the rationale for each material edit.
 
-## معايير المساهمة
-- احترام حقوق الإنسان والكرامة والمساواة.
-- توضيح الفرق بين الحقائق والافتراضات والمقترحات.
-- عدم تقديم المسودات بوصفها قوانين نافذة أو قرارات معتمدة.
-- توثيق المصادر وتجنب الادعاءات غير القابلة للتحقق.
-- عدم إدراج بيانات شخصية أو سرية دون أساس مشروع.
+## Contribution standards
+- Respect human rights, dignity, and equality.
+- Distinguish facts, assumptions, and proposals.
+- Do not present drafts as laws in force or officially adopted decisions.
+- Cite sources and avoid claims that cannot be verified.
+- Do not include personal or confidential data without a lawful basis.
 
-## مراجعة التغييرات
-تخضع التغييرات الجوهرية لمراجعة متعددة التخصصات، ويجب توضيح أثرها على الحقوق والرقابة والأمن وقابلية الطعن.
+## Review of changes
+Material changes should receive multidisciplinary review. Contributors should explain the effects of proposed changes on rights, oversight, security, and the ability to challenge decisions.
