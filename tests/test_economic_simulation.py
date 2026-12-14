@@ -82,6 +82,39 @@ class EconomicSimulationTests(unittest.TestCase):
         self.assertEqual(len(rows), 2)
         self.assertIn("vulnerable_average_coverage", rows[0])
 
+    def test_minimum_coverage_baseline_protects_everyone_first(self):
+        people = generate_population(60, 31)
+        total = sum(person.needs["food"] for person in people)
+        allocation = _weighted_fair_allocation(
+            people, "food", total * 0.65, "iag", minimum_coverage_floor=0.5
+        )
+        ratios = [
+            allocation[person.person_id] / person.needs["food"]
+            for person in people
+        ]
+        self.assertTrue(all(ratio >= 0.5 - 1e-9 for ratio in ratios))
+        self.assertLessEqual(sum(allocation.values()), total * 0.65 + 1e-7)
+
+    def test_severe_shortage_scales_baseline_equally(self):
+        people = generate_population(60, 32)
+        total = sum(person.needs["food"] for person in people)
+        allocation = _weighted_fair_allocation(
+            people, "food", total * 0.2, "iag", minimum_coverage_floor=0.5
+        )
+        ratios = [
+            allocation[person.person_id] / person.needs["food"]
+            for person in people
+        ]
+        self.assertAlmostEqual(min(ratios), 0.2, places=8)
+        self.assertAlmostEqual(max(ratios), 0.2, places=8)
+
+    def test_invalid_minimum_coverage_floor_is_rejected(self):
+        people = generate_population(10, 33)
+        with self.assertRaises(ValueError):
+            _weighted_fair_allocation(
+                people, "food", 10.0, "iag", minimum_coverage_floor=1.1
+            )
+
     def test_invalid_shock_is_rejected(self):
         with self.assertRaises(ValueError):
             Shock(3, 2, "food", 0.5)
