@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Conservative lexical triage only. A mention is not proof of endorsement; only narrow affirmative patterns trigger a high-severity conflict flag.",
   "signals": [
     {
@@ -7,10 +7,10 @@
       "severity": "high",
       "reason": "Text appears to affirmatively authorize or legalize a direct attack on a protected core safeguard.",
       "patterns": [
-        "\\\\b(authorize|authorizes|authorized|permit|permits|permitted|allow|allows|allowed|legalize|legalizes|legalized|impose|imposes|imposed)\\\\s+(the use of\\\\s+)?(torture|enslavement|slavery)\\\\b",
-        "\\\\b(torture|enslavement|slavery)\\\\s+(is|are)\\\\s+(permitted|authorized|legal)\\\\b",
-        "\\\\b(abolish|suspend|remove)\\\\s+(the\\\\s+)?(right to|protection against)\\\\s+(independent court|legal personhood|freedom of conscience|effective remedy)\\\\b",
-        "\\\\bdeprive\\\\s+(a person|people|persons)\\\\s+of\\\\s+(all )?(fundamental rights|legal personhood)\\\\b"
+        "\\b(authorize|authorizes|authorized|permit|permits|permitted|allow|allows|allowed|legalize|legalizes|legalized|impose|imposes|imposed)\\s+(the use of\\s+)?(torture|enslavement|slavery)\\b",
+        "\\b(torture|enslavement|slavery)\\s+(is|are)\\s+(permitted|authorized|legal)\\b",
+        "\\b(abolish|suspend|remove)\\s+(the\\s+)?(right to|protection against)\\s+(independent court|legal personhood|freedom of conscience|effective remedy)\\b",
+        "\\bdeprive\\s+(a person|people|persons)\\s+of\\s+(all )?(fundamental rights|legal personhood)\\b"
       ]
     },
     {
@@ -18,7 +18,7 @@
       "severity": "review",
       "reason": "A protected-rights term is mentioned; context and whether the proposal prohibits or permits it must be assessed by a human reviewer.",
       "patterns": [
-        "\\\\b(torture|enslavement|slavery)\\\\b"
+        "\\b(torture|enslavement|slavery)\\b"
       ]
     },
     {
@@ -26,10 +26,10 @@
       "severity": "review",
       "reason": "Text refers to coercive action without meaningful human adjudication.",
       "patterns": [
-        "\\\\bautomatically impose\\\\b",
-        "\\\\bwithout human review\\\\b",
-        "\\\\bsolely on an automated decision\\\\b",
-        "\\\\bautomated punishment\\\\b"
+        "\\bautomatically impose\\b",
+        "\\bwithout human review\\b",
+        "\\bsolely on an automated decision\\b",
+        "\\bautomated punishment\\b"
       ]
     },
     {
@@ -37,10 +37,10 @@
       "severity": "review",
       "reason": "Text suggests secret rules or unreviewable authority.",
       "patterns": [
-        "\\\\bsecret law\\\\b",
-        "\\\\bunreviewable power\\\\b",
-        "\\\\bno right to appeal\\\\b",
-        "\\\\bwithout appeal\\\\b"
+        "\\bsecret law\\b",
+        "\\bunreviewable power\\b",
+        "\\bno right to appeal\\b",
+        "\\bwithout appeal\\b"
       ]
     },
     {
@@ -48,8 +48,8 @@
       "severity": "review",
       "reason": "Text may authorize exclusion based on protected or status-related characteristics.",
       "patterns": [
-        "\\\\bexclude (people|persons|applicants) based on (religion|race|sex|disability|wealth|origin)\\\\b",
-        "\\\\bdeny essential services based on wealth\\\\b"
+        "\\bexclude (people|persons|applicants) based on (religion|race|sex|disability|wealth|origin)\\b",
+        "\\bdeny essential services based on wealth\\b"
       ]
     }
   ]
