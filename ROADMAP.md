@@ -28,6 +28,11 @@ This roadmap tracks a research project. Completing a document or software task d
 - [ ] Obtain independent review of constitutional and institutional drafts.
 - [ ] Develop measurable safeguards against wealth-based political influence and privilege.
 - [x] Publish a rights-based fair resource allocation research framework in English and Arabic.
+- [x] Build a reproducible synthetic economy simulator for food, energy, medicine, and housing shortages, with comparative allocation policies and unit tests.
+- [x] Publish bilingual economic simulation documentation and command-line instructions.
+- [ ] Validate model assumptions with independent economists, clinicians, housing specialists, and human-rights researchers.
+- [ ] Add household, geography, transport, storage, production, trade, and appeal-process dynamics.
+- [ ] Run sensitivity analyses across population seeds, vulnerability weights, and shortage scenarios; publish limitations and results.
 - [ ] Research fair, transparent allocation models for scarce essential resources without assuming that a money-free model is feasible.
 
 ## Phase 4 — Research and validation
