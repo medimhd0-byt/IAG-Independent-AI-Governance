@@ -28,7 +28,7 @@ A single global governance framework composed of multiple independent AI systems
 
 ## Current governance and prototype status
 
-Both English and Arabic constitutional drafts are now at 0.4. The technical charter is at draft 0.3. The drafts affirm equal civic standing regardless of wealth or office, define public roles as accountable duties of service, and leave non-monetary economic design open for further research. The Arabic text still requires independent legal-language review. The prototype ruleset is versioned separately from the constitutional draft; software checks are not a complete constitutional interpretation.
+Both English and Arabic constitutional drafts are now at 0.6. The new foundational-principles and entrenchment protocol is published in English and Arabic. These are project commitments and research drafts, not legally entrenched rules until adopted through a legitimate legal process. The technical charter is at draft 0.3. The drafts affirm equal civic standing regardless of wealth or office, define public roles as accountable duties of service, and leave non-monetary economic design open for further research. The Arabic text still requires independent legal-language review. The prototype ruleset is versioned separately from the constitutional draft; software checks are not a complete constitutional interpretation.
 
 ## Proposed constitutional layers
 
@@ -79,6 +79,8 @@ See the bilingual simulation notes for metrics and limitations.
 
 - [Project Charter](docs/project-charter-en.md)
 - [Constitutional Draft](docs/constitution/constitution-en.md)
+- [Foundational Principles and Entrenchment Protocol — English](docs/foundational-principles-en.md)
+- [المبادئ الأساسية وبروتوكول التحصين — العربية](docs/foundational-principles-ar.md)
 - [Economic Equality and Public Service Charter](docs/economic-equality-charter-en.md)
 - [Research Foundations](docs/research-foundations-en.md)
 - [Multi-Agent Research Protocol](docs/multi-agent-research-protocol.md)
