@@ -27,7 +27,7 @@ class HashChainedAuditTests(unittest.TestCase):
             append_audit(self.make_result(), str(path))
             record = json.loads(path.read_text(encoding="utf-8"))
             record["status"] = "ALTERED"
-            path.write_text(json.dumps(record) + "\\n", encoding="utf-8")
+            path.write_text(json.dumps(record) + "\n", encoding="utf-8")
             result = verify_audit(str(path))
             self.assertFalse(result["valid"])
             self.assertIn("Hash mismatch", result["error"])
@@ -35,7 +35,7 @@ class HashChainedAuditTests(unittest.TestCase):
     def test_append_refuses_invalid_existing_chain(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "audit.jsonl"
-            path.write_text('{"not":"a valid chain"}\\n', encoding="utf-8")
+            path.write_text('{"not":"a valid chain"}\n', encoding="utf-8")
             with self.assertRaises(ValueError):
                 append_audit(self.make_result(), str(path))
 
