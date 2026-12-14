@@ -1,6 +1,6 @@
 # IAG Core — Prototype Architecture
 
-**Status:** Research design note, Draft 0.1  
+**Status:** Research design note, Draft 0.2  
 **Scope:** Local, deterministic simulation only.
 
 ## Components
@@ -8,13 +8,14 @@
 1. **Proposal model** — structured input describing a proposal, affected groups, evidence, rights impact, and whether it requests real-world action.
 2. **Role-based reviewers** — deterministic reviewers for rights, safety, and transparency. They are rule-based Python classes, not AI models.
 3. **Constitutional gate** — a separate blocking check for missing impact assessment, missing affected groups, missing evidence, and any request for real-world execution.
-4. **Review engine** — combines reviewer concerns and blocking reasons into a traceable status.
-5. **Audit writer** — appends a JSON record to a local JSON Lines file for experiments.
+4. **Review engine** — combines reviewer concerns and blocking reasons into a traceable status. Reviewer sets can be injected for controlled tests; reviewer names must be unique.
+5. **Disagreement escalation** — differing reviewer positions are recorded explicitly and require human review. A majority vote never overrides a constitutional block or silently erases dissent.
+6. **Audit writer** — appends a JSON record to a local JSON Lines file for experiments.
 
 ## Review statuses
 
 - `REJECTED_BY_GUARDRAILS`: one or more blocking conditions were detected.
-- `REQUIRES_HUMAN_REVIEW`: no blocking condition was detected, but one or more reviewer concerns remain.
+- `REQUIRES_HUMAN_REVIEW`: reviewer concerns or disagreement remain.
 - `SIMULATION_CLEAR_NOT_APPROVAL`: the limited checks found no issue. This is not legal approval, a policy authorization, or evidence of safety.
 
 ## Trust boundaries
