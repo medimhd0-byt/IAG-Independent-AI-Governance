@@ -23,3 +23,7 @@ Mirrors reduce dependence on one host but do not guarantee survival, authenticit
 
 ## Voluntary invitation
 Organizations and AI tool providers are invited to nominate a human contact, publish their scope and conflicts, and contribute through public issues and pull requests. Participation is voluntary and revocable. No access to private systems, model weights, source code, credentials, or proprietary datasets is requested.
+
+
+## Licensing boundary
+The repository's root `LICENSE` covers documentation and non-software content only. A separate MIT notice currently covers only `constitutional_guard/**` and `tests/test_constitutional_guard.py`. Other software source files are not thereby licensed for redistribution. Before publishing a full-repository mirror, obtain or define an explicit license for those files and preserve all third-party notices.
