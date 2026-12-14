@@ -8,27 +8,31 @@ from simulations.economic_model import Shock, simulate
 
 def run_sensitivity(population_size=3000, months=6,
                     seeds=(3, 7, 11, 19, 23),
-                    supply_ratios=(0.75, 0.92, 1.0)):
+                    supply_ratios=(0.75, 0.92, 1.0),
+                    minimum_coverage_floors=(0.25, 0.5, 0.75)):
     rows = []
     for seed in seeds:
         for ratio in supply_ratios:
-            shocks = [
+            for floor in minimum_coverage_floors:
+                shocks = [
                 Shock(2, 3, "food", 0.45),
                 Shock(3, 4, "energy", 0.55),
                 Shock(4, 4, "medicine", 0.35),
                 Shock(5, 6, "housing", 0.70),
             ]
-            result = simulate(
-                population_size=population_size, months=months, seed=seed,
-                base_supply_ratio=ratio, shocks=shocks,
-                policies=("iag", "equal", "wealth"),
-            )
-            for entry in result["results"]:
-                if entry["policy"] != "iag":
-                    continue
-                rows.append({
+                result = simulate(
+                    population_size=population_size, months=months, seed=seed,
+                    base_supply_ratio=ratio, shocks=shocks,
+                    policies=("iag", "equal", "wealth"),
+                    minimum_coverage_floor=floor,
+                )
+                for entry in result["results"]:
+                    if entry["policy"] != "iag":
+                        continue
+                    rows.append({
                     "seed": seed,
                     "base_supply_ratio": ratio,
+                    "minimum_coverage_floor": floor,
                     "month": entry["month"],
                     "food_coverage": entry["resources"]["food"]["coverage"],
                     "energy_coverage": entry["resources"]["energy"]["coverage"],
