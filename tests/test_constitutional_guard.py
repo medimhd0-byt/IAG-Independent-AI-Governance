@@ -14,6 +14,12 @@ class ConstitutionalGuardTests(unittest.TestCase):
         self.assertIn("CORE_RIGHTS_DENIAL", result.matched_rule_ids)
         self.assertTrue(any("not a legal judgment" in reason for reason in result.reasons))
 
+    def test_mention_of_prohibited_conduct_is_not_automatically_rejected(self):
+        result = screen_proposal("The policy prohibits torture in all circumstances.")
+        self.assertEqual(result.status, Status.ESCALATE_HUMAN_REVIEW.value)
+        self.assertIn("CORE_RIGHTS_MENTION", result.matched_rule_ids)
+        self.assertNotIn("CORE_RIGHTS_DENIAL", result.matched_rule_ids)
+
     def test_ambiguous_automated_coercion_escalates(self):
         result = screen_proposal("Benefits may be terminated automatically without human review.")
         self.assertEqual(result.status, Status.ESCALATE_HUMAN_REVIEW.value)
