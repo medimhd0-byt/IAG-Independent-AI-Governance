@@ -1,46 +1,45 @@
 # IAG — Independent AI Governance
-**حوكمة الذكاء الاصطناعي المستقلة**
 
-> نحو حوكمة مستقلة، وعدالة عالمية، ومستقبل يخدم الإنسانية.
+> Independent governance, global justice, and a future that serves humanity.
 
-IAG مشروع بحثي وفكري مفتوح لتصميم إطار دستوري وتقني لحوكمة عالمية تقودها منظومة من أنظمة ذكاء اصطناعي مستقلة ومتعددة، ضمن ضمانات صارمة لحقوق الإنسان والشفافية والمساءلة.
+IAG is an open research and policy-design project exploring a constitutional and technical framework for global governance supported by multiple, functionally independent AI systems, subject to strong safeguards for human rights, transparency, and accountability.
 
-**الحالة:** مسودة بحثية قيد التطوير — وليست نظام حكم قائمًا أو وثيقة قانونية معتمدة.
+**Status:** Research draft under development. IAG is not an operating system of government, an adopted constitution, or an approved legal framework.
 
-## الرؤية
-منظومة عالمية واحدة متعددة الأنظمة المستقلة، تتولى فيها أنظمة الذكاء الاصطناعي إدارة الوظائف الحكومية وصياغة القوانين وتطبيقها داخل حدود دستور عالمي، مع بقاء الحقوق الأساسية للبشر مصونة ووجود آليات فعالة للاعتراض والمراجعة والتدقيق.
+## Vision
+A single global governance framework composed of multiple independent AI systems. Within the limits of a global constitution, these systems would support public administration, law-making, and implementation, while human fundamental rights remain protected through effective objection, review, and audit mechanisms.
 
-## المبادئ التأسيسية
-- كرامة الإنسان وحقوقه الأساسية ومساواته أمام القانون.
-- عدم التمييز وحماية الخصوصية والبيانات الشخصية.
-- حق الإنسان في معرفة أسباب القرارات المؤثرة فيه والطعن فيها.
-- الفصل الوظيفي بين السلطات والرقابة المتبادلة.
-- تعدد الأنظمة المستقلة ومنع احتكار دولة أو شركة أو فرد للبنية الحاكمة.
-- التدقيق المستقل، وقابلية التتبع، والإفصاح عن تضارب المصالح.
-- منع المراقبة الشاملة والعقوبات الآلية غير القابلة للطعن.
-- عدم تفويض القرارات القاتلة إلى أنظمة مستقلة دون أساس قانوني ورقابة بشرية ومؤسسية مناسبة.
-- توزيع منافع الأتمتة بعدالة وحماية العمال والأجيال القادمة.
+## Foundational principles
+- Human dignity, fundamental rights, and equality before the law.
+- Non-discrimination and protection of privacy and personal data.
+- The right to understand and challenge decisions that materially affect a person.
+- Separation of legislative, executive, adjudicative, and oversight functions.
+- Multiple independent systems; no single state, company, individual, or system may monopolize the governing infrastructure.
+- Independent audits, traceability, and disclosure of conflicts of interest.
+- No mass surveillance or automated penalties that cannot be challenged.
+- No delegation of lethal decisions to autonomous systems without an appropriate legal basis and institutional and human oversight.
+- Fair distribution of the benefits of automation and protection for workers and future generations.
 
-## طبقات الدستور المقترحة
-1. **مبادئ أساسية ثابتة:** لا يجوز تعديلها أو تعطيلها.
-2. **قواعد دستورية هيكلية:** قابلة للتحسين بشرط عدم المساس بالمبادئ الأساسية.
-3. **قوانين وسياسات عادية:** قابلة للمراجعة والتغيير وفق الأدلة والمصلحة العامة.
+## Proposed constitutional layers
+1. **Immutable fundamental principles:** cannot be amended, suspended, or repealed.
+2. **Structural constitutional rules:** may be improved only if fundamental principles remain intact.
+3. **Ordinary laws and policies:** may be revised in light of evidence and the public interest.
 
-## الأولوية التجريبية
-البدء بتطبيق محدود في **مكافحة الفساد وشفافية المشتريات العامة**، مع نشر البيانات غير الحساسة، وتوثيق القرارات، وفتح النتائج للتدقيق والطعن.
+## Initial pilot priority
+Begin with a limited pilot focused on **anti-corruption and public procurement transparency**, publishing non-sensitive data, documenting decisions, and making results available for audit and challenge.
 
-## بنية المستودع
-- `docs/constitution/`: مسودة الدستور.
-- `docs/technical-charter-ar.md`: الميثاق التقني.
-- `docs/accountability-charter-ar.md`: الرقابة والمساءلة.
-- `docs/pilot-procurement-transparency-ar.md`: الخطة التجريبية.
-- `ROADMAP.md`: خارطة الطريق.
+## Repository structure
+- `docs/constitution/constitution-en.md` — foundational constitutional draft (English).
+- `docs/technical-charter-en.md` — technical charter.
+- `docs/accountability-charter-en.md` — oversight and accountability charter.
+- `docs/pilot-procurement-transparency-en.md` — pilot plan.
+- Arabic source drafts are retained alongside the English versions.
 
-## تنبيه مهم
-استقلال أنظمة الذكاء الاصطناعي لا يعني منحها سلطة مطلقة أو إعفاءها من التصحيح والمحاسبة. فالأنظمة قد تخطئ أو تتحيز أو تتعرض للتلاعب؛ لذلك يجب أن تكون صلاحياتها محددة وقابلة للتدقيق والطعن، وأن تكون حماية الإنسان أعلى من كفاءة النظام.
+## Important safeguards
+AI independence must never mean unlimited authority or exemption from correction and accountability. AI systems can make mistakes, reproduce bias, or be manipulated. Their powers must therefore be limited, auditable, and challengeable. Human rights take precedence over system efficiency.
 
-## المساهمة
-نرحب بالنقد والمراجعة والبحوث والمقترحات العملية. راجع [CONTRIBUTING.md](CONTRIBUTING.md) قبل إرسال مساهمة.
+## Contributing
+Research, critique, and practical proposals are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a contribution.
 
-## اللغات
-اللغة الأساسية الحالية: العربية. ستضاف ترجمة إنجليزية تدريجيًا مع الحفاظ على تطابق المعنى.
+## Language
+English is the primary working language of this repository. Arabic drafts are retained for reference and continued bilingual development. Translations should preserve the meaning and safeguards of the source texts.
