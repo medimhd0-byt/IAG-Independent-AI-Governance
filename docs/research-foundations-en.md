@@ -29,7 +29,7 @@ This is a curated starting bibliography, not an endorsement of every author's co
 
 The project may respectfully study ethical themes in religious texts while protecting freedom of religion, belief, and non-belief. No scripture, religious authority, or interpretation may be imposed as a qualification for rights, public services, or civic standing.
 
-- Qur'an, 16:90: commonly translated as calling for justice, excellence, and generosity, while forbidding oppression and wrongdoing. Translation and interpretation vary.
+- Qur'an, 16:90: “Indeed, Allah commands justice and excellence and giving to relatives, and forbids immorality, bad conduct, and oppression” (an explanatory English rendering; translations vary). The Arabic text begins: «إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ...». Qur'an, 4:135 is also frequently discussed in relation to standing firmly for justice, even against one's own interests.
 - Qur'an, 4:135: a passage frequently discussed in relation to standing firm for justice, including against one's own interests.
 - Bible, Micah 6:8 (King James Version): “...to do justly, and to love mercy, and to walk humbly with thy God.” This is a public-domain translation; other translations differ.
 - Bible, Matthew 25:35–40: a passage often discussed in Christian ethics concerning care for people in need. Interpretations differ across traditions.
