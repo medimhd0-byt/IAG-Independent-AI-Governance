@@ -77,10 +77,12 @@ class EconomicSimulationTests(unittest.TestCase):
 
     def test_sensitivity_runner_is_reproducible(self):
         rows = run_sensitivity(
-            population_size=30, months=2, seeds=(5,), supply_ratios=(0.9,)
+            population_size=30, months=2, seeds=(5,), supply_ratios=(0.9,),
+            minimum_coverage_floors=(0.5,),
         )
         self.assertEqual(len(rows), 2)
         self.assertIn("vulnerable_average_coverage", rows[0])
+        self.assertEqual(rows[0]["minimum_coverage_floor"], 0.5)
 
     def test_minimum_coverage_baseline_protects_everyone_first(self):
         people = generate_population(60, 31)
