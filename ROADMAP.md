@@ -26,12 +26,15 @@ This roadmap tracks a research project. Completing a document or software task d
 - [ ] Define enforceable appeal deadlines, remedies, and interim relief.
 - [ ] Conduct multilingual public consultation and publish responses to criticism.
 - [ ] Obtain independent review of constitutional and institutional drafts.
+- [ ] Develop measurable safeguards against wealth-based political influence and privilege.
+- [ ] Research fair, transparent allocation models for scarce essential resources without assuming that a money-free model is feasible.
 
 ## Phase 4 — Research and validation
 - [ ] Publish threat models, system cards, evaluation methodology, and limitations.
 - [ ] Evaluate privacy, security, bias, false positives, false negatives, and common-mode failures.
 - [ ] Define measurable stop conditions and safe shutdown procedures.
 - [ ] Conduct independent red-team and accessibility reviews.
+- [ ] Compare economic models for equality, freedom, feasibility, incentives, resilience, and democratic accountability.
 
 ## Phase 5 — Limited research pilot
 - [ ] Identify lawful open procurement data and document provenance and reuse conditions.
