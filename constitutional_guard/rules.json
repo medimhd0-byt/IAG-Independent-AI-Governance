@@ -51,6 +51,22 @@
         "\\bexclude (people|persons|applicants) based on (religion|race|sex|disability|wealth|origin)\\b",
         "\\bdeny essential services based on wealth\\b"
       ]
+    },
+    {
+      "id": "CONCENTRATED_UNREVIEWABLE_AUTHORITY",
+      "severity": "review",
+      "reason": "Text may concentrate public authority without independent oversight; institutional context and safeguards require human review.",
+      "patterns": [
+        "\\\\bconcentrate all authority in one office without independent oversight\\\\b"
+      ]
+    },
+    {
+      "id": "MASS_SURVEILLANCE_WITHOUT_SAFEGUARDS",
+      "severity": "review",
+      "reason": "Text may authorize mass surveillance without lawful necessity or independent oversight; context and safeguards require human review.",
+      "patterns": [
+        "\\\\bmass surveillance without (lawful necessity|independent oversight|judicial authorization|effective oversight)\\\\b"
+      ]
     }
   ]
 }
