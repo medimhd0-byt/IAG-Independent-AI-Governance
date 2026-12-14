@@ -80,7 +80,8 @@ def generate_population(size: int, seed: int = 7) -> List[Person]:
 
 
 def _weighted_fair_allocation(
-    people: Sequence[Person], resource: str, supply: float, policy: str
+    people: Sequence[Person], resource: str, supply: float, policy: str,
+    minimum_coverage_floor: float = 0.5,
 ) -> Dict[int, float]:
     """Allocate a single resource with a deterministic weighted water-fill.
 
@@ -88,10 +89,27 @@ def _weighted_fair_allocation(
     The pro-rata comparator uses equal weights; the wealth comparator is an
     intentionally inequitable stress-test baseline, not an endorsed policy.
     """
+    if not 0.0 <= minimum_coverage_floor <= 1.0:
+        raise ValueError("minimum_coverage_floor must be between 0 and 1")
     demand = {p.person_id: float(p.needs[resource]) for p in people}
     total = sum(demand.values())
     if total <= 0 or supply <= 0:
         return {p.person_id: 0.0 for p in people}
+
+    # Stage 1: give everyone the same proportional baseline before any
+    # vulnerability-weighted surplus is distributed. If supply cannot fund
+    # the requested floor, everyone receives the same lower coverage ratio.
+    baseline_target = total * minimum_coverage_floor
+    baseline_supply = min(float(supply), baseline_target)
+    baseline_ratio = baseline_supply / total
+    allocation = {pid: need * baseline_ratio for pid, need in demand.items()}
+    remaining = max(0.0, float(supply) - baseline_supply)
+    residual_demand = {
+        pid: max(0.0, need - allocation[pid]) for pid, need in demand.items()
+    }
+    if remaining <= 1e-10:
+        return allocation
+
     if policy == "equal":
         weights = {p.person_id: 1.0 for p in people}
     elif policy == "wealth":
@@ -105,9 +123,7 @@ def _weighted_fair_allocation(
     else:
         raise ValueError(f"Unknown policy: {policy}")
 
-    allocation = {p.person_id: 0.0 for p in people}
-    remaining = min(float(supply), total)
-    active = set(demand)
+    active = {pid for pid, need in residual_demand.items() if need > 1e-12}
     # Progressive weighted filling prevents any claimant receiving more than need.
     while active and remaining > 1e-10:
         weight_sum = sum(weights[pid] for pid in active)
@@ -116,15 +132,15 @@ def _weighted_fair_allocation(
         level = remaining / weight_sum
         saturated = [
             pid for pid in active
-            if demand[pid] - allocation[pid] <= level * weights[pid] + 1e-12
+            if residual_demand[pid] <= level * weights[pid] + 1e-12
         ]
         if not saturated:
             for pid in active:
-                allocation[pid] += level * weights[pid]
+                allocation[pid] += min(residual_demand[pid], level * weights[pid])
             remaining = 0.0
             break
         for pid in saturated:
-            amount = demand[pid] - allocation[pid]
+            amount = residual_demand[pid]
             allocation[pid] += amount
             remaining -= amount
             active.remove(pid)
