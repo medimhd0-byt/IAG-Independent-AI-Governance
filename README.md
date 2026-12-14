@@ -118,6 +118,14 @@ Arabic drafts are retained alongside the English documents under the correspondi
 
 External AI agents are not controlled or automatically enlisted by this repository. Contributions remain voluntary, auditable, and subject to human review. Agreement among AI systems is not public consent or legal authority.
 
+## Constitutional and human-rights risk assessment
+
+- [Risk assessment prototype — English](docs/constitutional-risk-assessment-en.md)
+- [تقييم المخاطر الدستورية وحقوق الإنسان — العربية](docs/constitutional-risk-assessment-ar.md)
+- [Deterministic triage implementation](constitutional_guard/risk_assessment.py)
+
+The prototype uses human-supplied ratings, with unknowns and high-risk dimensions routed to review. A low-priority result is not approval, legal validation, or proof of safety. The scoring model is unvalidated and must not be used for decisions about individuals or access to essential services.
+
 ## Project policies
 
 - [Governance](GOVERNANCE.md)
