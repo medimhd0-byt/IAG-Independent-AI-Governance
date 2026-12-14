@@ -1,30 +1,25 @@
-name: IAG Core tests
+name: Python tests
 
 on:
   push:
-    paths:
-      - "core/**"
-      - "examples/**"
-      - "tests/**"
-      - "pyproject.toml"
-      - ".github/workflows/tests.yml"
   pull_request:
-    paths:
-      - "core/**"
-      - "examples/**"
-      - "tests/**"
-      - "pyproject.toml"
-      - ".github/workflows/tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-  unit-tests:
+  test:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
