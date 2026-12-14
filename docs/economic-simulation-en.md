@@ -24,7 +24,9 @@ The IAG policy is deterministic and inspectable. It does not learn, reason as a 
 
 ## Allocation logic
 
-For each resource and month, the model calculates synthetic demand, applies supply constraints and active shocks, assigns IAG weights using vulnerability and medical acuity for medicine, and uses weighted progressive filling until claims are met or the resource is exhausted. It records delivered quantities, unmet demand, coverage, and distributional indicators.
+For each resource and month, the model first applies a **50% proportional baseline target** to every person's modeled need before distributing any remaining supply by policy weights. If total supply is too low to reach that target, everyone receives the same lower proportional coverage; the model must not describe this as a guaranteed real-world minimum. Remaining supply is allocated using weighted progressive filling, with IAG weights based on vulnerability and medical acuity for medicine. It records delivered quantities, unmet demand, coverage, and distributional indicators.
+
+The baseline is a provisional design choice, not a validated human-rights threshold. The 50% parameter can be changed when calling the allocation function; any policy version used for research should disclose the value. A baseline-first rule reduces the risk that priority weights leave some people with near-zero provision while others receive much more, but it cannot solve absolute scarcity.
 
 The model deliberately excludes wealth from IAG weights. It does not yet model household bargaining, geography, transport, local stockpiles, production, imports, prices, or appeal adjudication.
 
