@@ -24,6 +24,7 @@ This roadmap tracks a research project. Completing a document or software task d
 - [ ] Evidence provenance and quality metadata.
 - [ ] Adversarial testing, correlated-failure tests, and reviewer manipulation tests.
 - [ ] Run and verify the full CI workflow; do not infer success from a queued run.
+- [x] Publish a limited, versioned constitutional text-screening prototype with bilingual documentation and unit-test cases; independent legal validation remains open.
 - [ ] Add a human-readable audit verification view to the interface.
 
 ## Phase 3 — Governance and public legitimacy
@@ -44,6 +45,7 @@ This roadmap tracks a research project. Completing a document or software task d
 - [ ] Research fair, transparent allocation models for scarce essential resources without assuming that a money-free model is feasible.
 
 ## Phase 4 — Research and validation
+- [x] Publish bilingual open-collaboration and project-continuity guidance, including voluntary AI participation and license-compliant mirrors.
 - [ ] Invite independent voluntary contributors and AI-assisted research teams through public, issue-linked workstreams.
 - [x] Build and test a reproducible multi-seed sensitivity-analysis runner; publishing interpreted scenario results remains open.
 - [ ] Add supply-chain, household, storage, production, and recovery dynamics to the economic simulator.
