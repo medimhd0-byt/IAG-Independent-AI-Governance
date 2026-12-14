@@ -26,6 +26,8 @@ This roadmap tracks a research project. Completing a document or software task d
 - [ ] Design plural public representation, local autonomy, and minority safeguards.
 - [ ] Define appointment, funding, removal, and conflict-of-interest rules for independent oversight.
 - [ ] Define enforceable appeal deadlines, remedies, and interim relief.
+- [x] Publish introductory project overviews in Arabic, English, French, German, Russian, Spanish, Simplified Chinese, Hindi, Portuguese, Japanese, Bengali, and Indonesian; establish a translation review policy.
+- [ ] Expand translations to the full constitutional, technical, and research documentation with qualified human review.
 - [ ] Conduct multilingual public consultation and publish responses to criticism.
 - [ ] Obtain independent review of constitutional and institutional drafts.
 - [ ] Develop measurable safeguards against wealth-based political influence and privilege.
