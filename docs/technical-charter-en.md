@@ -44,5 +44,12 @@ Use access-controlled, privacy-preserving, hash-chained logs with external check
 ## 9. Evaluation and public reporting
 Measure subgroup error and outcome disparities, false-positive and false-negative rates, calibration, robustness, appeal outcomes, incident severity, service availability, human-review quality, and environmental resource use. Publish methodology, limitations, and results, subject to lawful privacy and security protections.
 
-## 10. Research prototype boundary
+## 10. AI constitutional rights-guarantee and social-duty functions
+- AI may continuously assess whether essential rights and public guarantees are accessible in practice, detect service gaps and discriminatory outcomes, notify independent oversight bodies, and coordinate lawful corrective administration.
+- AI may formulate and update general social-duty proposals within constitutional limits. Duties must be public, necessary, proportionate, fairly allocated, and open to public scrutiny and individual challenge.
+- AI must not create secret obligations, ideological loyalty tests, forced-labour requirements, or automated penalties. Coercive enforcement requires a clear legal basis, independent human adjudication, due process, and appeal.
+- Rights monitoring must use privacy-preserving indicators and must not become generalized surveillance or individual social scoring.
+- The system must preserve evidence, explain uncertainty, disclose conflicts, and escalate rights conflicts rather than unilaterally deciding whose fundamental rights may be sacrificed.
+
+## 11. Research prototype boundary
 IAG Core currently uses deterministic rule-based reviewers. It is not a multi-model AI system, has no public-sector integration, and cannot authorize or execute real-world actions. Any future model adapter must be opt-in, isolated, independently evaluated, privacy-reviewed, and unable to bypass constitutional checks.
