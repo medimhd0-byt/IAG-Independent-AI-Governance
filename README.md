@@ -123,7 +123,7 @@ Research, critique, and practical proposals are welcome. Please read [CONTRIBUTI
 
 ## Languages and international access
 
-English is the current reference language for technical specifications, and Arabic remains a maintained project language. Introductory project overviews are now available in Arabic, French, German, Russian, Spanish, Simplified Chinese, Hindi, Portuguese, Japanese, Bengali, and Indonesian.
+English is the current reference language for technical specifications, and Arabic remains a maintained project language. Introductory project overviews are now available in 18 languages: Arabic, English, French, German, Russian, Spanish, Simplified Chinese, Hindi, Portuguese, Japanese, Bengali, Indonesian, Italian, Turkish, Korean, Vietnamese, Urdu, and Swahili.
 
 - [Multilingual project overview index](docs/translations/README.md)
 - [Language and Translation Policy](docs/language-policy.md)
