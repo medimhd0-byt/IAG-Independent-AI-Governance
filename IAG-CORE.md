@@ -1,25 +1,30 @@
 # IAG Core — Prototype 0.1
 
-IAG Core is the first executable research prototype in this repository. It is a local Python simulation of a multi-role review process with a small constitutional policy gate and a JSON Lines audit log.
+IAG Core is a local Python simulation of a multi-role review process. It combines deterministic reviewers, a small constitutional policy gate, and a local JSON Lines audit log.
 
 ## What it demonstrates
+
 - Three transparent, deterministic review roles: rights, safety, and transparency.
 - A separate constitutional guardrail check.
 - Explicit outcomes and reasons.
-- A local append-only audit log for experiments.
-- Unit tests for basic blocking conditions.
+- A local audit log for experiments.
+- Unit tests for blocking conditions and audit serialization.
+- A GitHub Actions workflow for repeatable tests.
 
 ## What it does not do
-- It does not contain autonomous or learning AI models.
+
+- It does not contain autonomous, learning, or independent AI models.
 - It does not connect to the internet or external AI APIs.
 - It does not enact laws, control infrastructure, or make public decisions.
 - It does not establish that a proposal is lawful, fair, safe, or constitutionally valid.
-- A clear result means only that this small demonstration did not detect its limited set of issues.
+- A clear result means only that this small demonstration did not detect issues within its limited rules.
 
 ## Requirements
+
 Python 3.10 or later. No third-party packages are required.
 
 ## Run the demonstration
+
 From the repository root:
 
 ```bash
@@ -29,15 +34,13 @@ python -m examples.demo
 The example writes a local audit entry to `data/audit.jsonl`.
 
 ## Run tests
+
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-## Next research steps
-1. Replace keyword heuristics with documented, testable policy rules.
-2. Define a versioned constitutional rule schema and formal review process.
-3. Add adversarial and property-based tests.
-4. Evaluate disagreement handling and correlated failures.
-5. Only later consider pluggable model adapters, with no decision authority and with strict data controls.
+See [Testing and Validation](docs/testing-en.md) and [Prototype Architecture](docs/architecture-en.md).
 
-All outputs are experimental and must remain subject to qualified human review.
+## Safety boundary
+
+The prototype has no real-world action executor. Any proposal requesting real-world execution is blocked. A simulation result is never an authorization or a substitute for qualified human, legal, and institutional review.
