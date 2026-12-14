@@ -23,8 +23,8 @@ class ScreeningResult:
     reasons: list
     proposal_fingerprint: str
     limitations: str = (
-        "Textual triage only. Not a legal finding, constitutional interpretation, "
-        "factual verification, approval, or authorization."
+        "Textual triage only. This is not approval, a legal finding, constitutional interpretation, "
+        "factual verification, or authorization."
     )
 
     def to_dict(self):
