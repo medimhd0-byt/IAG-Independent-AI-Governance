@@ -102,6 +102,7 @@ Arabic drafts are retained alongside the English documents under the correspondi
 
 - [Open call for independent review and voluntary AI-assisted contributions](https://github.com/medimhd0-byt/IAG-Independent-AI-Governance/issues/2) — review the constitutional safeguards and submit documented criticism.
 
+- [Open call for voluntary collaboration and independent mirrors — Issue #4](https://github.com/medimhd0-byt/IAG-Independent-AI-Governance/issues/4)
 - [Open collaboration and continuity policy — English](docs/open-collaboration-and-continuity-en.md)
 - [سياسة التعاون المفتوح واستمرارية المشروع — العربية](docs/open-collaboration-and-continuity-ar.md)
 - [Constitutional screening prototype — English](docs/constitutional-screening-en.md)
