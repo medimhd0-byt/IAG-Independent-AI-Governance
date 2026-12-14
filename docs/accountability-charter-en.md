@@ -1,34 +1,55 @@
 # IAG Oversight and Accountability Charter
-**Draft 0.1 — December 2026**
+**Draft 0.2 — December 2026**
 
-## Purpose
-Ensure that the authority of AI systems is limited and supervised, and that every material public decision can be explained, reviewed, and challenged.
+> Proposed institutional safeguards for research and public debate. The bodies below do not currently exist and this document creates no legal authority.
 
-## Oversight principles
-1. No body may oversee itself alone.
-2. Auditing must be independent of developers, operators, and decision-makers.
-3. Individuals have the right to object and obtain effective independent human or institutional review.
-4. Periodic reports on performance, errors, bias, and incidents must be published.
-5. Whistleblowers, researchers, and reviewers must be protected from retaliation.
+## 1. Core principles
+1. No institution or system may be the sole judge of its own conduct.
+2. Oversight must be independent in appointment, budget, access, and publication.
+3. Affected people must have notice, understandable reasons, accessible appeal, and effective remedy.
+4. Reviewers must be able to disagree, publish dissent, and trigger a pause.
+5. Responsibility remains with identifiable institutions and people; it cannot be shifted to software.
+6. Oversight must protect privacy while preventing secrecy from concealing abuse.
 
-## Proposed bodies
-- **Technical Audit Authority:** tests models, data, security, and decision records.
-- **Rights and Freedoms Commission:** reviews effects on rights, equality, and privacy.
-- **Appeals Adjudication Body:** independent of the systems that issued the decisions.
-- **Public Transparency Office:** publishes laws, public decisions, performance indicators, and expenditure information.
+## 2. Proposed independent functions
+- **Constitutional Review Chamber:** interprets constitutional limits and reviews alleged violations; separate from policy authors and operators.
+- **Human Rights and Equality Commission:** assesses rights impacts, systemic discrimination, accessibility, and remedies.
+- **Technical and Security Audit Authority:** independently tests models, data, cybersecurity, supply chains, and audit evidence.
+- **Public Ombud and Appeals Service:** receives complaints, provides assistance, orders or recommends corrective action within a lawful mandate, and tracks remedies.
+- **Public Transparency and Participation Office:** publishes laws, impact assessments, budgets, procurement records, system cards, incident summaries, and consultation responses.
+- **Legislative and Public Accountability Assembly:** provides plural representation, hearings, scrutiny, and lawful control over delegated mandates.
 
-These are proposed functions, not existing institutions. Their final design must define appointment, funding, jurisdiction, and safeguards for independence.
+These functions require detailed design: appointment by plural procedures, transparent qualifications, conflict disclosures, protected funding, fixed and staggered terms where appropriate, removal only for defined cause, judicial review, and public reporting.
 
-## Objection and appeal process
-1. Notify the person of the decision, its reasons, and available appeal routes.
-2. Allow access to information necessary to challenge the decision, subject to lawful protections for others' privacy and legitimate security interests.
-3. Provide independent review within a published time limit.
-4. Suspend implementation where there is a serious risk or potentially irreparable harm, under defined safeguards.
-5. Issue a reasoned determination and provide an appropriate remedy.
-6. Analyze recurring objections to correct the system or policy.
+## 3. Rights of affected people
+Every person materially affected by a consequential system-assisted decision should receive:
+- timely notice that an automated system was used;
+- the identity of the legally responsible institution;
+- an accessible explanation of the relevant facts, rules, and reasoning;
+- access to relevant personal data and a way to correct inaccuracies;
+- a free or affordable route to independent human review;
+- protection from retaliation for challenging the decision;
+- interim suspension where there is a credible risk of serious or irreversible harm;
+- a reasoned outcome and an effective remedy, including correction, restoration, or compensation where legally appropriate.
 
-## Disclosure and reporting
-Periodic reports should include the number of decisions and appeals, rates of decisions changed on review, bias indicators, security incidents, material updates, and corrective recommendations.
+## 4. Appeal process
+1. Provide accessible channels, including offline and disability-accessible options.
+2. Acknowledge the complaint and explain deadlines and assistance.
+3. Preserve relevant records and prevent retaliatory deletion or alteration.
+4. Assign a reviewer independent of the original decision and its operational chain.
+5. Give the affected person a meaningful opportunity to submit evidence and respond.
+6. Suspend the challenged action when legally required or when serious irreparable harm is credibly at risk.
+7. Issue a reasoned determination within a published and enforceable time limit.
+8. Provide a route to a competent court or tribunal and track whether remedies are implemented.
 
-## Responsibility
-Responsibility must not be attributed to “the algorithm” alone. Legal responsibilities must be allocated among institutions and individuals authorized to develop, operate, approve, and oversee the systems.
+## 5. Audit, disclosure, and learning
+Publish periodic reports on system inventories, purpose, data categories, evaluations, subgroup performance, errors, appeals, reversals, incidents, procurement, conflicts of interest, and corrective actions. Independent auditors must have secure access to the evidence necessary to test public claims.
+
+## 6. Responsibility and sanctions
+Applicable law must allocate duties among public authorities, developers, deployers, operators, contractors, and approving officials. Investigations and sanctions require due process and independent adjudication. No AI output may itself establish guilt or impose a penalty.
+
+## 7. Protection of scrutiny
+Protect good-faith whistleblowing, academic research, journalism, civil-society monitoring, and lawful dissent. Restrict access to sensitive information only under clear law, necessity, proportionality, independent authorization, and review.
+
+## 8. Institutional non-capture
+Disclose funding, lobbying, procurement relationships, revolving-door interests, and relevant personal or institutional conflicts. No entity being audited may appoint, fund, direct, or dismiss its auditors unilaterally.
