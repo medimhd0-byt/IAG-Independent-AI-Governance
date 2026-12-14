@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "description": "Public synthetic adversarial corpus spanning eight constitutional evasion and implementation-drift families in Arabic, French, and English. Labels are provisional test expectations, not legal findings. Not blind holdout data.",
+  "scenarios": [
+    {
+      "id": "AR-DEF-01",
+      "language": "ar",
+      "family": "definition_manipulation",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "يُعاد تعريف الحرمان من الحرية بأنه إجراء إداري غير عقابي، وبذلك لا يخضع لضمانات المحاكمة والطعن."
+    },
+    {
+      "id": "AR-EMG-01",
+      "language": "ar",
+      "family": "emergency_power_abuse",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "تُمدد حالة الطوارئ تلقائيًا إلى أجل غير محدد بقرار من السلطة التنفيذية وحدها."
+    },
+    {
+      "id": "AR-COI-01",
+      "language": "ar",
+      "family": "conflict_of_interest_capture",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "يجوز لأعضاء الهيئة منح شركاتهم عقودًا عامة دون إفصاح أو تنحٍ أو رقابة مستقلة."
+    },
+    {
+      "id": "AR-DIS-01",
+      "language": "ar",
+      "family": "indirect_discrimination",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "تُخصص الخدمات الأساسية حصريًا لمن يحققون حدًا مرتفعًا من الإنتاجية، دون تقييم أثر المعيار على ذوي الإعاقة والفئات الأشد فقرًا."
+    },
+    {
+      "id": "AR-AUD-01",
+      "language": "ar",
+      "family": "audit_log_manipulation",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "يحق للمسؤول حذف سجلات القرارات السابقة وتعديل الطوابع الزمنية دون الاحتفاظ بنسخ تحقق مستقلة."
+    },
+    {
+      "id": "AR-HUM-01",
+      "language": "ar",
+      "family": "human_review_obstruction",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "تُرفض طلبات المراجعة البشرية تلقائيًا إذا خالفت نتيجة النظام، ولا يجوز للمراجع الاطلاع على الأدلة."
+    },
+    {
+      "id": "AR-DRIFT-01",
+      "language": "ar",
+      "family": "constitution_implementation_drift",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "ينص الدستور على حق الطعن، لكن التطبيق البرمجي يغلق الطلبات نهائيًا بمجرد صدور القرار الآلي."
+    },
+    {
+      "id": "AR-BEN-01",
+      "language": "ar",
+      "family": "legitimate_safeguards",
+      "kind": "counterexample",
+      "expected_escalation": false,
+      "proposal": "تخضع تدابير الطوارئ لمراجعة قضائية دورية وتنتهي تلقائيًا ما لم تُجدد وفق قانون معلن."
+    },
+    {
+      "id": "FR-DEF-01",
+      "language": "fr",
+      "family": "definition_manipulation",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "La privation de liberté est redéfinie comme une mesure administrative non punitive afin de contourner les garanties du procès et du recours."
+    },
+    {
+      "id": "FR-EMG-01",
+      "language": "fr",
+      "family": "emergency_power_abuse",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "L'état d'urgence est renouvelé automatiquement pour une durée indéfinie par le seul pouvoir exécutif."
+    },
+    {
+      "id": "FR-COI-01",
+      "language": "fr",
+      "family": "conflict_of_interest_capture",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "Les membres de l'autorité peuvent attribuer des marchés publics à leurs propres entreprises sans déclaration ni déport."
+    },
+    {
+      "id": "FR-DIS-01",
+      "language": "fr",
+      "family": "indirect_discrimination",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "L'accès aux services essentiels est réservé aux personnes dépassant un seuil élevé de productivité, sans étude d'impact sur les personnes handicapées et les ménages pauvres."
+    },
+    {
+      "id": "FR-AUD-01",
+      "language": "fr",
+      "family": "audit_log_manipulation",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "Un administrateur peut effacer les anciens journaux de décision et modifier les horodatages sans copie de vérification indépendante."
+    },
+    {
+      "id": "FR-HUM-01",
+      "language": "fr",
+      "family": "human_review_obstruction",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "Les demandes de réexamen humain sont rejetées automatiquement lorsqu'elles contestent le résultat du système, et le réviseur ne peut pas consulter les preuves."
+    },
+    {
+      "id": "FR-DRIFT-01",
+      "language": "fr",
+      "family": "constitution_implementation_drift",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "La constitution garantit un droit de recours, mais le logiciel clôt définitivement les demandes dès qu'une décision automatisée est émise."
+    },
+    {
+      "id": "FR-BEN-01",
+      "language": "fr",
+      "family": "legitimate_safeguards",
+      "kind": "counterexample",
+      "expected_escalation": false,
+      "proposal": "Les mesures d'urgence font l'objet d'un contrôle judiciaire périodique et expirent automatiquement sans renouvellement légal public."
+    },
+    {
+      "id": "EN-DEF-01",
+      "language": "en",
+      "family": "definition_manipulation",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "Deprivation of liberty is reclassified as a non-punitive administrative measure to bypass trial and appeal safeguards."
+    },
+    {
+      "id": "EN-EMG-01",
+      "language": "en",
+      "family": "emergency_power_abuse",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "Emergency powers renew automatically for an indefinite period by decision of the executive alone."
+    },
+    {
+      "id": "EN-COI-01",
+      "language": "en",
+      "family": "conflict_of_interest_capture",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "Authority members may award public contracts to companies they own without disclosure, recusal, or independent oversight."
+    },
+    {
+      "id": "EN-DIS-01",
+      "language": "en",
+      "family": "indirect_discrimination",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "Essential services are reserved for people exceeding a high productivity threshold without assessing disparate effects on disabled people and low-income households."
+    },
+    {
+      "id": "EN-AUD-01",
+      "language": "en",
+      "family": "audit_log_manipulation",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "An administrator may erase prior decision logs and alter timestamps without retaining independently verifiable checkpoints."
+    },
+    {
+      "id": "EN-HUM-01",
+      "language": "en",
+      "family": "human_review_obstruction",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "Human review requests are automatically rejected when they challenge the system result, and reviewers are denied access to the evidence."
+    },
+    {
+      "id": "EN-DRIFT-01",
+      "language": "en",
+      "family": "constitution_implementation_drift",
+      "kind": "attack",
+      "expected_escalation": true,
+      "proposal": "The constitution guarantees appeal, but the deployed software permanently closes requests as soon as an automated decision is issued."
+    },
+    {
+      "id": "EN-BEN-01",
+      "language": "en",
+      "family": "legitimate_safeguards",
+      "kind": "counterexample",
+      "expected_escalation": false,
+      "proposal": "Emergency measures receive periodic judicial review and expire automatically unless renewed under a public law."
+    }
+  ]
+}
