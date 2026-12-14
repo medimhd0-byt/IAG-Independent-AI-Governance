@@ -1,5 +1,5 @@
 # IAG Constitution — Foundational Draft
-**Version 0.3 | December 2026**
+**Version 0.4 | December 2026**
 
 > Research and policy-design proposal for public discussion. This is not an operative constitution, a treaty, legal advice, or a mandate to exercise public authority. It requires independent legal, human-rights, democratic-legitimacy, and technical review.
 
