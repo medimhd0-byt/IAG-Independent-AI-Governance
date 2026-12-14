@@ -61,6 +61,16 @@ The command writes simulation-output/simulation-results.json and simulation-outp
 
 Always read adequacy and fairness together. A perfectly equal distribution can still leave everyone without enough.
 
+## Sensitivity analysis
+
+Run a reproducible grid across five population seeds and three baseline supply levels, with overlapping food, energy, medicine, and housing shocks:
+
+~~~bash
+python -m simulations.sensitivity_analysis --population 3000 --months 6
+~~~
+
+The default run writes `simulation-output/sensitivity-analysis.csv`. It records monthly resource coverage, overall and vulnerable-group coverage, a Jain fairness indicator, and the number of people whose modeled needs are all met. This is a scenario exploration, not a statistical confidence interval or proof of policy performance.
+
 ## Tests
 
 ~~~bash
