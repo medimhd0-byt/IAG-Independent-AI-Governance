@@ -97,6 +97,11 @@ def assess_risk(
     score = round(sum(normalized.values()) / len(DIMENSIONS), 2) if complete else None
     highest = max((value for value in normalized.values() if value is not None), default=None)
 
+    if highest is not None and highest >= 3:
+        reasons.append("At least one risk dimension is rated high or critical (3 or 4).")
+    if score is not None and score >= 2:
+        reasons.append("The average indicator is elevated; dimension-level findings must still be examined separately.")
+
     if flags:
         status, band = "STOP_AND_ESCALATE", "RED_LINE_CONCERN"
     elif (not complete or not evidence_documented or not affected_groups_identified
