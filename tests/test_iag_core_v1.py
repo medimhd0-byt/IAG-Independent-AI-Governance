@@ -28,7 +28,7 @@ class IAGCoreV1Tests(unittest.TestCase):
         result = run_review(
             Proposal(
                 "p-2",
-                "The proposal permanently removes fundamental rights from a group.",
+                "The proposal will deprive people of all fundamental rights.",
                 "synthetic test",
                 evidence_refs=["https://example.invalid/evidence"],
                 affected_groups_identified=True,
