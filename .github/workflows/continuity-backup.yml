@@ -1,0 +1,33 @@
+name: Continuity snapshot
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 1 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create source archive and checksum
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p snapshot
+          git archive --format=tar.gz --prefix=IAG-Independent-AI-Governance/ HEAD > snapshot/source.tar.gz
+          sha256sum snapshot/source.tar.gz > snapshot/SHA256SUMS.txt
+          git rev-parse HEAD > snapshot/COMMIT.txt
+          git tag --list --sort=-creatordate | head -20 > snapshot/RECENT_TAGS.txt
+      - name: Upload snapshot artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: iag-source-snapshot-${{ github.sha }}
+          path: snapshot/
+          retention-days: 90
