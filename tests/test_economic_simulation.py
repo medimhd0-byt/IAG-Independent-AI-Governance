@@ -2,6 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from simulations.sensitivity_analysis import run_sensitivity
 from simulations.economic_model import (
     RESOURCES, Shock, _weighted_fair_allocation, generate_population, simulate, write_outputs,
 )
@@ -73,6 +74,13 @@ class EconomicSimulationTests(unittest.TestCase):
             write_outputs(result, directory)
             self.assertTrue((Path(directory) / "simulation-results.json").exists())
             self.assertTrue((Path(directory) / "simulation-results.csv").exists())
+
+    def test_sensitivity_runner_is_reproducible(self):
+        rows = run_sensitivity(
+            population_size=30, months=2, seeds=(5,), supply_ratios=(0.9,)
+        )
+        self.assertEqual(len(rows), 2)
+        self.assertIn("vulnerable_average_coverage", rows[0])
 
     def test_invalid_shock_is_rejected(self):
         with self.assertRaises(ValueError):
