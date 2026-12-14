@@ -1,5 +1,6 @@
 # Human review ownership hints; branch protection must be enabled separately.
 # A CODEOWNERS entry does not by itself require approval.
+* @medimhd0-byt
  /docs/constitution/ @medimhd0-byt
  /docs/foundational-principles-*.md @medimhd0-byt
  /constitutional_guard/ @medimhd0-byt
