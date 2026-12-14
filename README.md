@@ -56,6 +56,12 @@ python -m examples.demo
 python -m unittest discover -s tests -v
 ```
 
+## Constitutional red-team evaluation
+
+- [Red-team engine — English](docs/constitutional-red-team-engine-en.md)
+- [محرك الاختبار الهجومي — العربية](docs/constitutional-red-team-engine-ar.md)
+- Run `python -m constitutional_guard.red_team --json` for the deterministic scenario report. The baseline intentionally records false positives and false negatives.
+
 ## Economic simulation
 
 - [Synthetic Economic Simulation — English](docs/economic-simulation-en.md)
