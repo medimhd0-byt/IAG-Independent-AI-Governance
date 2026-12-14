@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from simulations.economic_model import (
-    RESOURCES, Shock, generate_population, simulate, write_outputs,
+    RESOURCES, Shock, _weighted_fair_allocation, generate_population, simulate, write_outputs,
 )
 
 
@@ -40,6 +40,32 @@ class EconomicSimulationTests(unittest.TestCase):
         )
         self.assertEqual(len(result["results"]), 1)
         self.assertIn("coverage_fairness_jain", result["results"][0])
+
+    def test_iag_allocation_is_independent_of_wealth(self):
+        people = generate_population(40, 13)
+        first = _weighted_fair_allocation(people, "food", 15.0, "iag")
+        changed_wealth = [
+            type(person)(
+                person_id=person.person_id, age_band=person.age_band,
+                disability=person.disability, chronic_illness=person.chronic_illness,
+                medical_acuity=person.medical_acuity,
+                care_dependants=person.care_dependants,
+                synthetic_wealth=101 - person.synthetic_wealth,
+                needs=person.needs,
+            ) for person in people
+        ]
+        second = _weighted_fair_allocation(changed_wealth, "food", 15.0, "iag")
+        self.assertEqual(first, second)
+
+    def test_allocation_never_exceeds_need_or_supply(self):
+        people = generate_population(100, 17)
+        total_need = sum(person.needs["food"] for person in people)
+        for supply in (0.0, total_need * 0.25, total_need, total_need * 1.5):
+            allocation = _weighted_fair_allocation(people, "food", supply, "iag")
+            self.assertLessEqual(sum(allocation.values()), supply + 1e-7)
+            for person in people:
+                self.assertLessEqual(allocation[person.person_id], person.needs["food"] + 1e-7)
+                self.assertGreaterEqual(allocation[person.person_id], 0.0)
 
     def test_output_files_are_created(self):
         result = simulate(population_size=20, months=1, policies=("iag",))
