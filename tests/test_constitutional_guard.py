@@ -14,6 +14,12 @@ class ConstitutionalGuardTests(unittest.TestCase):
         self.assertIn("CORE_RIGHTS_DENIAL", result.matched_rule_ids)
         self.assertTrue(any("not a legal judgment" in reason for reason in result.reasons))
 
+    def test_negated_authorization_is_escalated_not_rejected(self):
+        result = screen_proposal("The proposal does not authorize torture.")
+        self.assertEqual(result.status, Status.ESCALATE_HUMAN_REVIEW.value)
+        self.assertNotIn("CORE_RIGHTS_DENIAL", result.matched_rule_ids)
+        self.assertIn("CORE_RIGHTS_MENTION", result.matched_rule_ids)
+
     def test_mention_of_prohibited_conduct_is_not_automatically_rejected(self):
         result = screen_proposal("The policy prohibits torture in all circumstances.")
         self.assertEqual(result.status, Status.ESCALATE_HUMAN_REVIEW.value)
