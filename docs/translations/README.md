@@ -16,6 +16,12 @@ IAG is an open research project exploring rights-based, accountable governance s
 - [日本語 — Japanese](overview-ja.md)
 - [বাংলা — Bengali](overview-bn.md)
 - [Bahasa Indonesia — Indonesian](overview-id.md)
+- [Italiano — Italian](overview-it.md)
+- [Türkçe — Turkish](overview-tr.md)
+- [한국어 — Korean](overview-ko.md)
+- [Tiếng Việt — Vietnamese](overview-vi.md)
+- [اردو — Urdu](overview-ur.md)
+- [Kiswahili — Swahili](overview-sw.md)
 
 ## Translation status
 
