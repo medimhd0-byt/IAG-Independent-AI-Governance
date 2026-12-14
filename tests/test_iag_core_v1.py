@@ -147,6 +147,26 @@ class IAGCoreV1Tests(unittest.TestCase):
         self.assertEqual(result.status,"HUMAN_REVIEW_REQUIRED")
         self.assertEqual(result.agent_reports,[])
         self.assertTrue(any("Sensitive personal data" in x for x in result.escalation_reasons))
+    def test_same_agent_identity_cannot_fill_multiple_roles(self):
+        class SharedIdentity(DeterministicDemoAgent):
+            def __init__(self, role):
+                super().__init__(role)
+                self.agent_id = "shared-single-agent"
+        result=run_review(self.valid_proposal(), audit_path=self.audit,
+                          agents=[SharedIdentity(r) for r in ROLES])
+        self.assertEqual(result.status,"HUMAN_REVIEW_REQUIRED")
+        self.assertTrue(any("identity is reused" in x for x in result.escalation_reasons))
+    def test_agent_cannot_cite_evidence_not_in_task(self):
+        class FabricatedCitation(DeterministicDemoAgent):
+            def analyze(self, task):
+                report=super().analyze(task)
+                if self.role == ROLES[1]:
+                    report.findings[0].evidence_refs=["urn:invented:not-in-task"]
+                return report
+        result=run_review(self.valid_proposal(), audit_path=self.audit,
+                          agents=[FabricatedCitation(r) for r in ROLES])
+        self.assertEqual(result.status,"HUMAN_REVIEW_REQUIRED")
+        self.assertTrue(any("failed validation or analysis" in x for x in result.escalation_reasons))
     def test_oversized_input_rejected(self):
         with self.assertRaises(ValueError):
             run_review(self.valid_proposal(text="x"*20001), audit_path=self.audit)
