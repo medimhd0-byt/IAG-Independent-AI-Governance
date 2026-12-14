@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use or cite the IAG project, please cite the repository and the specific version or commit you consulted."
+title: "IAG — Independent AI Governance"
+type: software
+authors:
+  - name: "IAG Project"
+    affiliation: "Independent research project"
+repository-code: "https://github.com/medimhd0-byt/IAG-Independent-AI-Governance"
+license: CC-BY-4.0
+version: "0.1.0"
+date-released: "2026-12-14"
+abstract: "An open research and policy-design project exploring a constitutional and technical framework for accountable AI-supported global governance."
