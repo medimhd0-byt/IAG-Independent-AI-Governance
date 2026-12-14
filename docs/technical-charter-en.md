@@ -1,5 +1,5 @@
 # IAG Technical Charter
-**Draft 0.2 — December 2026**
+**Draft 0.3 — December 2026**
 
 > A proposed engineering standard for research and future evaluation. It does not certify any system as safe or authorize deployment.
 
