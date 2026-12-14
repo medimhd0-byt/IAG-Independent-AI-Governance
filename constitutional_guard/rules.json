@@ -1,0 +1,47 @@
+{
+  "version": "0.1.0",
+  "description": "Conservative lexical signals for triage only; patterns are not legal rules or exhaustive tests.",
+  "signals": [
+    {
+      "id": "CORE_RIGHTS_DENIAL",
+      "severity": "high",
+      "reason": "Text appears to authorize an explicit denial of a protected core right.",
+      "patterns": [
+        "\\b(torture|enslavement|slavery)\\b",
+        "\\b(abolish|suspend|remove)\\s+(the\\s+)?(right to|protection against)\\s+(independent court|legal personhood|freedom of conscience|effective remedy)\\b",
+        "\\bdeprive\\s+(a person|people|persons)\\s+of\\s+(all )?(fundamental rights|legal personhood)\\b"
+      ]
+    },
+    {
+      "id": "AUTOMATED_COERCION",
+      "severity": "review",
+      "reason": "Text refers to coercive action without meaningful human adjudication.",
+      "patterns": [
+        "\\bautomatically impose\\b",
+        "\\bwithout human review\\b",
+        "\\bsolely on an automated decision\\b",
+        "\\bautomated punishment\\b"
+      ]
+    },
+    {
+      "id": "SECRET_OR_UNREVIEWABLE_POWER",
+      "severity": "review",
+      "reason": "Text suggests secret rules or unreviewable authority.",
+      "patterns": [
+        "\\bsecret law\\b",
+        "\\bunreviewable power\\b",
+        "\\bno right to appeal\\b",
+        "\\bwithout appeal\\b"
+      ]
+    },
+    {
+      "id": "DISCRIMINATORY_EXCLUSION",
+      "severity": "review",
+      "reason": "Text may authorize exclusion based on protected or status-related characteristics.",
+      "patterns": [
+        "\\bexclude (people|persons|applicants) based on (religion|race|sex|disability|wealth|origin)\\b",
+        "\\bdeny essential services based on wealth\\b"
+      ]
+    }
+  ]
+}
