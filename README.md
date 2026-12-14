@@ -56,6 +56,12 @@ python -m examples.demo
 python -m unittest discover -s tests -v
 ```
 
+## Independent constitutional validation
+
+- [Independent validation protocol — English](docs/independent-constitutional-validation-protocol-en.md)
+- [بروتوكول التحقق الدستوري المستقل — العربية](docs/independent-constitutional-validation-protocol-ar.md)
+- [Independent validation report template](docs/independent-validation-report-template.md)
+
 ## Economic simulation
 
 - [Synthetic Economic Simulation — English](docs/economic-simulation-en.md)
