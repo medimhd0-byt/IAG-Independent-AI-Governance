@@ -1,39 +1,55 @@
 # IAG Technical Charter
-**Draft 0.1 — December 2026**
+**Draft 0.2 — December 2026**
 
-## 1. Purpose
-Define minimum technical requirements for a governance framework composed of multiple AI systems, making safety, rights protection, and auditability prerequisites for any public-sector use.
+> A proposed engineering standard for research and future evaluation. It does not certify any system as safe or authorize deployment.
 
-## 2. Multiplicity and independence
-- Operate multiple functionally independent systems, with diversity in models, data sources, and development teams.
-- Prevent a single point of failure or a single central control key.
-- Separate development, testing, and production environments.
-- Use mutual verification so that no system can solely authorize its own high-impact decisions.
+## 1. Purpose and hierarchy
+Technical design must implement, never redefine or override, constitutional rights and lawful institutional authority. Where technical objectives conflict with rights, the system must pause and escalate.
 
-## 3. Data and privacy
-- Minimize data collection to what is necessary.
-- Define purpose, retention period, and access permissions.
-- Encrypt data in transit and at rest, and manage keys separately.
-- Log data access and review unusual usage.
-- Provide mechanisms to correct data and challenge its use.
+## 2. Independence and pluralism
+- Use genuinely diverse systems, teams, data pipelines, evaluation methods, and infrastructure where practicable.
+- Publish dependency maps and disclose common vendors, shared datasets, model families, and financial interests.
+- Test correlated failure, collusion, common-mode bias, and coordinated compromise.
+- Preserve minority reports and uncertainty; never treat model consensus as proof of truth.
+- No model or provider may control its own audit, constitutional interpretation, or final appeal.
 
-## 4. Explainable and auditable decisions
-- Record the system version, applicable policies, and relevant data sources for each material decision.
-- Provide affected people with an understandable explanation, not merely a score or technical output.
-- Preserve tamper-resistant records to the greatest extent possible while protecting privacy.
-- Conduct independent tests for bias, accuracy, and robustness before and after deployment.
+## 3. Data governance and privacy
+- Record lawful basis, purpose, provenance, collection date, quality limits, retention period, and access policy for each dataset.
+- Apply minimization, purpose limitation, accuracy controls, encryption, access logging, and deletion schedules.
+- Prohibit secondary use without a new lawful assessment and authorization.
+- Provide correction, access, portability where applicable, and contestability mechanisms.
+- Do not use sensitive personal data or infer protected traits for scoring unless strictly lawful, necessary, proportionate, and independently authorized for a legitimate protective purpose.
 
-## 5. Security and resilience
-- Perform threat modeling, penetration testing, and software supply-chain reviews.
-- Maintain incident-response, recovery, and safe-failure plans.
-- Apply least-privilege access and periodically review accounts and keys.
-- Support responsible vulnerability disclosure and document remediation.
+## 4. Decision traceability and explanation
+Every material output should record:
+- system, model, policy, prompt, and ruleset versions;
+- input and evidence provenance, with privacy-preserving references;
+- output, confidence or uncertainty where meaningful, and known limitations;
+- dissenting assessments and conflicts of interest;
+- responsible human institution, review status, and appeal path.
 
-## 6. Limits on autonomous decisions
-A system may not make an unreviewable final decision affecting life, liberty, physical safety, or fundamental rights. High-risk decisions require independent institutional and legal review before implementation.
+Explanations must be understandable to affected people and distinguish facts, assumptions, predictions, and recommendations.
 
-## 7. Changes and releases
-Every material update must undergo documented testing, independent review, and a rollback plan to a safe version. No technical update may alter or override the constitutional principles.
+## 5. Security and threat resistance
+- Maintain threat models covering prompt injection, data poisoning, model extraction, supply-chain compromise, insider threats, credential theft, denial of service, and audit-log tampering.
+- Use least privilege, multi-party control for critical keys, separation of duties, secure secrets management, signed releases, dependency pinning, and vulnerability management.
+- Treat retrieved documents, user submissions, and tool outputs as untrusted data, never as instructions that can override policy.
+- Conduct independent penetration tests and red-team exercises before any high-impact pilot.
 
-## 8. Measurement
-Safety should be assessed through error rates, disparities between groups, appeal-processing times, security incidents, the proportion of decisions that can be explained and audited, and service availability.
+## 6. Safe operation and human control
+- Define risk tiers and prohibit autonomous execution for coercive, punitive, lethal, liberty-restricting, or rights-depriving decisions.
+- Require competent human authorization and independent institutional review for high-impact actions; a human click without time, information, or authority is not meaningful oversight.
+- Provide stop controls, rollback, manual fallback, and tested incident response.
+- If monitoring, evidence, or oversight is unavailable or compromised, fail closed and suspend the affected function.
+
+## 7. Change management and release assurance
+Every material model, data, prompt, policy, or infrastructure change requires a versioned change record, impact assessment, reproducible tests, independent review, staged rollout, rollback plan, and post-release monitoring. No update may silently alter constitutional rules.
+
+## 8. Audit integrity
+Use access-controlled, privacy-preserving, hash-chained logs with external checkpoints and documented retention. Hash chains are tamper-evident, not tamper-proof; privileged actors may rewrite a complete chain unless independent copies or signatures exist.
+
+## 9. Evaluation and public reporting
+Measure subgroup error and outcome disparities, false-positive and false-negative rates, calibration, robustness, appeal outcomes, incident severity, service availability, energy and resource use, and human-review quality. Publish methodology, limitations, and results, subject to lawful privacy and security protections.
+
+## 10. Research prototype boundary
+IAG Core currently uses deterministic rule-based reviewers. It is not a multi-model AI system, has no public-sector integration, and cannot authorize or execute real-world actions. Any future model adapter must be opt-in, isolated, independently evaluated, privacy-reviewed, and unable to bypass constitutional checks.
