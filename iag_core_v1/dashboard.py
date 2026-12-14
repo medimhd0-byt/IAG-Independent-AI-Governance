@@ -2,7 +2,7 @@
 import json
 import os
 from pathlib import Path
-from .audit import verify_ledger
+from iag_core_v1.audit import verify_ledger
 
 def _audit_directory():
     root = Path(os.environ.get("IAG_AUDIT_DIR", "./data/iag-audit")).expanduser().resolve()
@@ -12,8 +12,11 @@ def _audit_directory():
 def _safe_ledger_path(root, filename):
     if not isinstance(filename, str) or not filename or Path(filename).name != filename or filename in {".", ".."}:
         raise ValueError("select a ledger filename from the configured audit directory")
-    candidate = (root / filename).resolve()
-    if candidate.parent != root or candidate.is_symlink():
+    original = root / filename
+    if original.is_symlink():
+        raise ValueError("symbolic links are not allowed in the audit directory")
+    candidate = original.resolve()
+    if candidate.parent != root:
         raise ValueError("ledger path must remain inside the configured audit directory")
     return candidate
 
