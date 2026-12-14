@@ -37,6 +37,8 @@ class ReviewResult:
     reasons: list[str]
     assessments: list[Assessment]
     disagreement: bool = False
+    ruleset_id: str = "IAG-CORE-GUARDRAILS-0.3"
+    rule_findings: list[dict[str, str]] = field(default_factory=list)
     created_at: str = field(
         default_factory=lambda: datetime.now(timezone.utc).isoformat()
     )
@@ -47,6 +49,8 @@ class ReviewResult:
             "status": self.status,
             "reasons": self.reasons,
             "disagreement": self.disagreement,
+            "ruleset_id": self.ruleset_id,
+            "rule_findings": self.rule_findings,
             "assessments": [item.to_dict() for item in self.assessments],
             "created_at": self.created_at,
         }
