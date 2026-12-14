@@ -1,67 +1,80 @@
 # IAG Constitution — Foundational Draft
-**Version 0.1 | December 2026**
+**Version 0.2 | December 2026**
 
-> An initial research document for discussion and development. It is not an operative constitution or legal advice, and this draft is not yet a complete final constitutional text.
+> Research and policy-design proposal for public discussion. This is not an operative constitution, a treaty, legal advice, or a mandate to exercise public authority. It requires independent legal, human-rights, democratic-legitimacy, and technical review.
 
 ## Preamble
-Recognizing the equal dignity and rights of all human beings, and acknowledging both the potential and risks of artificial intelligence, the IAG project proposes a constitutional framework for global governance using multiple functionally independent AI systems in service of the public good, without diminishing human rights or placing any system above the law.
+We affirm the equal dignity, freedom, and rights of every person. We recognize that artificial intelligence can support public reasoning and administration, but can also concentrate power, reproduce discrimination, enable surveillance, and make errors at scale. This framework therefore places technology under law, rights, public legitimacy, independent oversight, and effective remedies.
 
-## Part I: Nature of the system
-1. IAG is based on one global governance framework composed of multiple independent systems, rather than a single model monopolizing decision-making.
-2. The systems may perform public-administration, rule-making, and implementation functions only within constitutionally defined competences.
-3. No system or technology provider derives authority outside this Constitution.
-4. All powers must be defined, publicly stated, auditable, and reviewable.
+## Part I — Constitutional supremacy and public legitimacy
+1. **Human dignity and fundamental rights are the purpose and outer limit of the system.** Administrative efficiency, economic growth, security claims, majority preference, and technical capability cannot by themselves justify violating them.
+2. The proposed framework is one global constitutional order implemented through multiple functionally independent institutions and technical systems. It is not one unrestricted central AI.
+3. No AI system, developer, operator, company, state, officeholder, or majority is above the Constitution or the law.
+4. Public authority must derive from a lawful and legitimate mandate, meaningful public participation, and transparent allocation of competences. This research project itself possesses no public mandate.
+5. Every power must have a defined legal basis, purpose, scope, duration, responsible institution, review path, and termination condition.
 
-## Part II: Rights and freedoms
-5. Human dignity, fundamental rights, and equality are supreme principles that may not be diminished.
-6. Unlawful discrimination based on race, sex, religion, language, origin, opinion, disability, social status, or any other protected characteristic is prohibited.
-7. Privacy and personal data shall be protected. Data may be collected only for a lawful, specific purpose and to the extent necessary.
-8. Every person has the right to know the general basis of an automated decision that materially affects their rights.
-9. Every person has the right to object, request effective independent review, and access an appropriate remedy.
-10. No penalty or substantial deprivation of rights may be imposed on the basis of an automated decision that cannot be challenged.
-11. The presumption of innocence, fair trial, right of defence, and access to an independent adjudicative body shall be guaranteed.
+## Part II — Entrenched fundamental guarantees
+6. Equal human dignity, equality before the law, non-discrimination, freedom of conscience and expression, personal liberty, privacy, due process, and access to an effective remedy are foundational guarantees.
+7. Discrimination based on race, colour, sex, language, religion, origin, disability, political or other opinion, property, birth, social status, or comparable protected grounds is prohibited. Differential treatment requires a lawful, legitimate, necessary, proportionate, evidence-based justification and independent review.
+8. Personal data may be processed only on a lawful basis, for a specified legitimate purpose, with necessity, proportionality, minimization, security, retention limits, and rights of access, correction, and challenge.
+9. No person may be subject to secret law or an undisclosed material rule. People affected by a consequential decision must receive accessible notice and meaningful reasons, subject only to narrow, lawful, reviewable limits.
+10. Everyone has the right to challenge a consequential decision before an independent human institution, obtain a timely and reasoned review, and receive an effective remedy where a violation occurred.
+11. The presumption of innocence, access to defence, equality of arms, an independent and impartial tribunal, and protection against arbitrary detention or punishment are guaranteed.
+12. No person may be deprived of liberty, essential benefits, legal status, livelihood, or other fundamental rights solely by an automated output. Human review must be meaningful, competent, independent, and capable of changing the outcome.
+13. Freedom of peaceful assembly, association, political participation, journalism, research, and lawful dissent must be protected. No system may score, punish, or suppress people for lawful criticism or opposition.
+14. Emergency measures must be lawful, strictly necessary, proportionate, time-limited, reviewable, and non-discriminatory. They may not suspend the core guarantees of dignity, protection from torture, legal personhood, or access to an independent remedy.
 
-## Part III: Powers and competences
-12. Legislative, executive, adjudicative, and oversight functions shall be separated, even where all functions make use of AI.
-13. A system that drafts a rule may not be the sole authority to interpret, implement, and review challenges to that same rule.
-14. Rules, their reasons, and impact assessments shall be published before taking effect, except in defined and temporary exceptional circumstances subject to subsequent review.
-15. Decisions with serious effects remain subject to independent institutional review and clear appeal procedures.
+## Part III — Distribution and limitation of powers
+15. Legislative, executive, adjudicative, electoral, and oversight functions must be institutionally separated. AI may assist each function, but cannot collapse them into one self-reviewing system.
+16. A system that drafts or recommends a rule may not be the sole interpreter, executor, and appellate reviewer of that rule.
+17. Final adjudication of rights, criminal guilt, coercive sanctions, and disputes must remain with legally constituted independent human institutions. AI may provide bounded assistance, never replace the tribunal.
+18. Laws and consequential policies must be published with their legal basis, rationale, impact assessment, responsible authority, effective date, and appeal route before taking effect, except for narrowly defined temporary measures subject to prompt publication and review.
+19. Delegated authority must be specific, limited, revocable, and recorded. No general or implied power may be inferred from technical capability.
 
-## Part IV: Immutable principles and development
-16. The fundamental principles in this Constitution are permanent and may not be amended, repealed, or suspended.
-17. Structural and procedural rules may be improved provided that fundamental principles are not diminished.
-18. Ordinary policies and laws may be amended on the basis of evidence, transparency, and periodic evaluation.
-19. No emergency, vote, or technical update may be used to override the fundamental principles.
+## Part IV — Entrenchment, interpretation, and change
+20. The foundational guarantees in Part II and the principles of dignity, equality, due process, accountable public authority, and independent remedy are non-derogable and may not be abolished, suspended, or reduced by amendment, emergency, referendum, vote, contract, or software update.
+21. Entrenchment does not freeze interpretation or prevent stronger protection. Independent constitutional interpretation may clarify the application of guarantees as society and technology change, provided that it does not diminish their substance.
+22. Structural rules may be amended only through a public, deliberative, evidence-based process with affected-community participation, independent rights review, published reasons, and safeguards against capture.
+23. Ordinary laws and policies may be revised through lawful procedures, transparent evidence, impact assessment, public consultation, and judicial review.
+24. No model update, dataset change, secret instruction, private contract, or emergency directive may silently change constitutional rules or their enforcement.
 
-## Part V: Multiple systems and independence
-20. The system shall consist of independent systems with diversity in design, operation, and testing to reduce common-mode failure risks.
-21. No single state, company, individual, or system may exercise exclusive control over the infrastructure, data, or operational keys.
-22. The framework shall use mutual verification, independent audits, and tests against manipulation and collusion.
-23. Every material public decision shall be documented with the responsible authority, relevant inputs, reasons, and version, while protecting sensitive data.
+## Part V — Plural systems and anti-capture safeguards
+25. Multiple systems must be diverse in model architecture, training and evaluation methods, data provenance, operators, and security domains where practicable. Merely running copies of one model does not establish independence.
+26. No single state, company, funder, individual, model provider, or infrastructure operator may hold unilateral control over constitutional interpretation, system deployment, audit evidence, or critical operational keys.
+27. Independence must be tested against shared data, common vendors, correlated failure, collusion, prompt injection, cyber compromise, and conflicts of interest. Disagreement must be preserved, not hidden by majority voting.
+28. No voting threshold may override fundamental rights, legal jurisdiction, or a blocking constitutional safeguard. A tie, material disagreement, missing evidence, or compromised reviewer triggers escalation and a safe pause.
+29. Material decisions must have traceable records of the responsible human institution, legal basis, policy and model versions, evidence provenance, uncertainty, dissent, and appeal outcome, with privacy-protective access controls.
 
-## Part VI: Accountability and security
-24. Systems shall undergo periodic assessments of safety, security, bias, and reliability.
-25. Material incidents, vulnerabilities, and unauthorized interventions must be reported and addressed.
-26. The automated nature of a decision does not exempt operators, developers, or authorized institutions from legal responsibility.
-27. An independent audit body shall be established with appropriately controlled access to logs and tests and the ability to publish public reports.
+## Part VI — Accountability, transparency, and remedy
+30. Independent oversight bodies must have protected budgets, plural appointment procedures, fixed terms where appropriate, access to necessary evidence, conflict-of-interest rules, and authority to investigate and publish findings.
+31. Individuals must be able to access their relevant records, correct inaccurate data, challenge inferences, and obtain human review without prohibitive cost or retaliation.
+32. Developers, deployers, operators, public institutions, and approving officials remain accountable under applicable law. “The algorithm decided” is not a defence.
+33. Serious incidents, material errors, security breaches, rights impacts, and unauthorized changes must be disclosed to appropriate authorities and affected people, with public reporting where lawful.
+34. Whistleblowers, independent researchers, journalists, auditors, and civil-society monitors must be protected against retaliation for good-faith scrutiny.
 
-## Part VII: Economy and social justice
-28. The project adopts a mixed-economy approach balancing markets, public ownership, and the social interest.
-29. The benefits of automation shall be distributed fairly, while protecting workers and supporting career transitions.
-30. Public resources shall be managed according to efficiency, fairness, transparency, and sustainability.
+## Part VII — Security, resilience, and environmental responsibility
+35. Systems must follow security-by-design, least privilege, separation of duties, secure development, independent testing, incident response, recovery, and safe shutdown.
+36. Critical functions must have tested manual fallback and continuity plans. Failure, uncertainty, or loss of trustworthy oversight must reduce authority, not expand it.
+37. Data collection and retention must be minimized. Surveillance must not be generalized or continuous without a strict lawful basis, necessity, proportionality, independent authorization, and remedy.
+38. Public infrastructure must assess energy, water, material, labour, and environmental impacts across its lifecycle.
 
-## Part VIII: Phased implementation
-31. Implementation shall begin with limited pilots that can be stopped and evaluated. No expansion of authority may occur until safety, effectiveness, and public acceptance have been demonstrated.
-32. Anti-corruption and public procurement transparency shall be an initial pilot area.
-33. Pilot results, performance indicators, side effects, and recommendations shall be published while protecting personal information and legitimate security-sensitive information.
+## Part VIII — Economic and social guarantees
+39. The framework supports a mixed economy in which markets, cooperatives, public services, and public ownership may coexist under fair competition and democratic law.
+40. Automation gains should be shared fairly. Public policy should support workers through transition, education, social protection, bargaining rights, and access to the benefits of productivity.
+41. Public resources and procurement must be managed transparently, fairly, sustainably, and with safeguards against conflicts of interest and concentration of economic power.
 
-## Open issues for review
-- Define mechanisms for global public representation and community participation.
-- Determine the independent constitutional adjudication body, its appointment process, and safeguards for its independence.
-- Define the limits of delegated authority during emergencies.
-- Allocate legal responsibility among developers, operators, public institutions, and systems.
-- Establish objective standards for measuring fairness, effectiveness, and concentration risks.
-- Design a democratic and lawful transition mechanism from existing systems to any future implementation.
+## Part IX — Implementation and limits
+42. Any implementation must proceed through lawful, narrow, reversible pilots with public notice, independent evaluation, measurable stop conditions, and accessible complaints.
+43. Initial research may examine public-procurement transparency using lawfully reusable data. Outputs may identify leads for qualified human investigation only; they may not declare guilt, blacklist, penalize, or exclude any person or organization.
+44. No expansion of authority may occur solely because a pilot is technically successful. Legality, rights compliance, public legitimacy, independent evaluation, and effective remedies are separate prerequisites.
+45. Any deployment proposal must include a shutdown plan, data deletion or return plan, continuity arrangements, and a route for affected people to obtain remedies after shutdown.
 
-## Editorial note
-This is a foundational draft of 33 preliminary articles intended to organize the project. It must not be described as the complete text of an earlier draft or as containing 95 articles. Any earlier detailed text must be recovered and reviewed before adopting a final numbering or edition.
+## Open constitutional questions
+- What lawful and democratically legitimate process could authorize a global framework across different constitutional traditions?
+- How should global representation, local autonomy, minority protections, and subsidiarity be balanced?
+- How are independent adjudicators appointed, removed, funded, and held accountable without political or technical capture?
+- What is the precise boundary between AI-supported administration and impermissible automated public authority?
+- Which guarantees require stronger non-derogable protection under international human-rights law?
+
+## Status
+This is a research draft. It has not been ratified, legally reviewed, translated through independent legal review, or tested in an operational institution. Its articles are proposals, not enforceable law.
