@@ -19,18 +19,10 @@
 - **Public Transparency and Participation Office:** publishes laws, impact assessments, budgets, procurement records, system cards, incident summaries, and consultation responses.
 - **Legislative and Public Accountability Assembly:** provides plural representation, hearings, scrutiny, and lawful control over delegated mandates.
 
-These functions require detailed design: appointment by plural procedures, transparent qualifications, conflict disclosures, protected funding, fixed and staggered terms where appropriate, removal only for defined cause, judicial review, and public reporting.
+These functions require detailed design: plural appointment procedures, transparent qualifications, conflict disclosures, protected funding, fixed and staggered terms where appropriate, removal only for defined cause, judicial review, and public reporting.
 
 ## 3. Rights of affected people
-Every person materially affected by a consequential system-assisted decision should receive:
-- timely notice that an automated system was used;
-- the identity of the legally responsible institution;
-- an accessible explanation of the relevant facts, rules, and reasoning;
-- access to relevant personal data and a way to correct inaccuracies;
-- a free or affordable route to independent human review;
-- protection from retaliation for challenging the decision;
-- interim suspension where there is a credible risk of serious or irreversible harm;
-- a reasoned outcome and an effective remedy, including correction, restoration, or compensation where legally appropriate.
+Every person materially affected by a consequential system-assisted decision should receive timely notice that automation was used; the identity of the legally responsible institution; an accessible explanation; access to relevant personal data and correction; an affordable route to independent human review; protection from retaliation; interim suspension where serious irreversible harm is credibly at risk; and an effective remedy where a violation occurred.
 
 ## 4. Appeal process
 1. Provide accessible channels, including offline and disability-accessible options.
@@ -52,4 +44,4 @@ Applicable law must allocate duties among public authorities, developers, deploy
 Protect good-faith whistleblowing, academic research, journalism, civil-society monitoring, and lawful dissent. Restrict access to sensitive information only under clear law, necessity, proportionality, independent authorization, and review.
 
 ## 8. Institutional non-capture
-Disclose funding, lobbying, procurement relationships, revolving-door interests, and relevant personal or institutional conflicts. No entity being audited may appoint, fund, direct, or dismiss its auditors unilaterally.
+Disclose funding, lobbying, procurement relationships, revolving-door interests, and relevant conflicts. No entity being audited may appoint, fund, direct, or dismiss its auditors unilaterally.
