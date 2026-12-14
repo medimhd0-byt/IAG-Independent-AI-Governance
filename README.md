@@ -28,6 +28,9 @@ A single global governance framework composed of multiple independent AI systems
 ## Initial research priority
 Study a narrowly scoped public-procurement transparency pilot using lawful, open data. AI outputs may identify patterns for human investigation; they must not independently accuse, punish, blacklist, or exclude people or organizations.
 
+## Software prototype
+- [IAG Core](IAG-CORE.md) — local Python simulation of multi-role review, constitutional guardrails, and audit logging. It is a research demonstration, not an operational governance system.
+
 ## Documentation
 - [Project Charter](docs/project-charter-en.md) — mission, scope, commitments, and limits.
 - [Constitutional Draft](docs/constitution/constitution-en.md) — 33 preliminary articles.
