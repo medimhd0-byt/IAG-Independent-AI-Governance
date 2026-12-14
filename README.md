@@ -87,7 +87,11 @@ See the bilingual simulation notes for metrics and limitations.
 - [Oversight and Accountability Charter](docs/accountability-charter-en.md)
 - [Public Procurement Pilot Plan](docs/pilot-procurement-transparency-en.md)
 - [Risk Register](docs/risk-register-en.md)
-- [Glossary](docs/glossary-en.md)
+- [Glossary — English](docs/glossary-en.md)
+- [المسرد — العربية](docs/glossary-ar.md)
+- [Glossaire — Français](docs/glossary-fr.md)
+- [Glossar — Deutsch](docs/glossary-de.md)
+- [Glosario — Español](docs/glossary-es.md)
 - [Roadmap](ROADMAP.md)
 
 Arabic drafts are retained alongside the English documents under the corresponding `-ar.md` paths.
@@ -123,9 +127,9 @@ Research, critique, and practical proposals are welcome. Please read [CONTRIBUTI
 
 ## Languages and international access
 
-English is the current reference language for technical specifications, and Arabic remains a maintained project language. Introductory project overviews are now available in 18 languages: Arabic, English, French, German, Russian, Spanish, Simplified Chinese, Hindi, Portuguese, Japanese, Bengali, Indonesian, Italian, Turkish, Korean, Vietnamese, Urdu, and Swahili.
+English is the current reference language for technical specifications, and Arabic remains a maintained project language. Introductory project overviews are now available in 18 languages. Core governance glossaries are available in English, Arabic, French, German, and Spanish.
 
-- [Multilingual project overview index](docs/translations/README.md)
+- [Multilingual project overview and glossary index](docs/translations/README.md)
 - [Language and Translation Policy](docs/language-policy.md)
 
 These are introductory drafts, not complete translations of every repository document. Human native-language and domain review is required before legal, medical, constitutional, or other high-impact use. Translations must preserve rights safeguards, limitations, uncertainty, and the source version. Additional languages can be contributed through the documented review process.
