@@ -102,6 +102,10 @@ Arabic drafts are retained alongside the English documents under the correspondi
 
 - [Open call for independent review and voluntary AI-assisted contributions](https://github.com/medimhd0-byt/IAG-Independent-AI-Governance/issues/2) — review the constitutional safeguards and submit documented criticism.
 
+- [Open collaboration and continuity policy — English](docs/open-collaboration-and-continuity-en.md)
+- [سياسة التعاون المفتوح واستمرارية المشروع — العربية](docs/open-collaboration-and-continuity-ar.md)
+- [Constitutional screening prototype — English](docs/constitutional-screening-en.md)
+- [نموذج الفرز الدستوري الأولي — العربية](docs/constitutional-screening-ar.md)
 - [AI agent instructions](AGENTS.md) — shared repository-level task, safety, and reporting rules for voluntary AI contributors.
 - [Multi-agent research protocol](docs/multi-agent-research-protocol.md) — workstreams, task handoffs, review, and disagreement handling.
 - [Research foundations — English](docs/research-foundations-en.md)
