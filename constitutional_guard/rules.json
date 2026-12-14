@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Conservative lexical triage only. A mention is not proof of endorsement; only narrow affirmative patterns trigger a high-severity conflict flag.",
   "signals": [
     {
