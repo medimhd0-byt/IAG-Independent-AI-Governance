@@ -25,3 +25,6 @@ Before redistributing a combined build, users must review the applicable license
 A contributor can license a contribution under MIT only if they own the relevant rights or are authorized to grant them, and if any upstream license obligations permit it. Contributors should disclose copied or adapted material and retain its required notices.
 
 This notice is a project licensing statement, not a legal opinion on ownership or a substitute for reviewing contribution history and third-party provenance.
+## Contribution requirements
+
+New contributors must follow [CONTRIBUTING.md](../CONTRIBUTING.md), including the provenance, ownership, third-party disclosure, and applicable-license representations. The Pull Request template provides a checklist. These statements help document contributor responsibility but do not independently verify ownership or replace legal review where rights are uncertain.
