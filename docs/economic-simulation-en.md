@@ -1,0 +1,84 @@
+# IAG Synthetic Economic Simulation — Research Note
+
+**Model version 0.1.0 | Research prototype**
+
+## Purpose
+
+This model explores how a rights-based allocation rule behaves when a synthetic community faces limited supplies of food, energy, medicine, and housing. It creates thousands of fictional people with different needs and vulnerability factors, then compares three transparent allocation policies.
+
+It is a simulation of policy rules, NOT an AI model, an operating economy, or a recommendation to deploy automated public authority.
+
+## What is represented
+
+- A configurable synthetic population (default: 3,000 people).
+- Different age bands, disability status, chronic illness, medical acuity, care responsibilities, and resource needs.
+- Four resources: food, energy, medicine, and housing capacity (measured as person-occupancy units).
+- Monthly supply constraints and time-bounded shortage shocks.
+- Reproducible random generation using a seed.
+- Three comparison policies:
+  - **IAG:** weighted progressive filling based on need and vulnerability. Wealth is excluded.
+  - **Equal:** equal allocation weights, subject to each person's demand.
+  - **Wealth stress test:** allocation weights based on synthetic wealth. This is an intentionally inequitable comparator, not an endorsed policy.
+
+The IAG policy is deterministic and inspectable. It does not learn, reason as a language model, or make real-world decisions.
+
+## Allocation logic
+
+For each resource and month, the model calculates synthetic demand, applies supply constraints and active shocks, assigns IAG weights using vulnerability and medical acuity for medicine, and uses weighted progressive filling until claims are met or the resource is exhausted. It records delivered quantities, unmet demand, coverage, and distributional indicators.
+
+The model deliberately excludes wealth from IAG weights. It does not yet model household bargaining, geography, transport, local stockpiles, production, imports, prices, or appeal adjudication.
+
+## Run locally
+
+Python 3.10+; no third-party packages required.
+
+~~~bash
+python -m simulations.run_simulation
+~~~
+
+Example with multiple simultaneous shortages:
+
+~~~bash
+python -m simulations.run_simulation --population 5000 --months 12 --seed 21 \
+  --shock food:3:5:0.45 \
+  --shock energy:4:7:0.55 \
+  --shock medicine:5:6:0.35 \
+  --shock housing:8:10:0.70
+~~~
+
+Optional parameters: --population, --months, --seed, --supply-ratio, --output, and repeatable --shock RESOURCE:START:END:MULTIPLIER.
+
+The command writes simulation-output/simulation-results.json and simulation-output/simulation-results.csv.
+
+## Metrics
+
+- Resource coverage: allocated quantity divided by total demand.
+- Unmet demand: requested quantity not supplied.
+- People fully met: number of people whose modeled needs across all four resources were fully met.
+- Average person coverage: mean of each person's average resource-coverage ratio.
+- Vulnerable average coverage: same measure for people with a higher modeled vulnerability score.
+- Jain coverage-fairness index: a distributional indicator from 0 to 1; higher values indicate more equal coverage, not necessarily more adequate coverage.
+
+Always read adequacy and fairness together. A perfectly equal distribution can still leave everyone without enough.
+
+## Tests
+
+~~~bash
+python -m unittest discover -s tests -v
+~~~
+
+The economic simulation tests check reproducibility, resource coverage bounds, shortage-shock behaviour, output generation, and input validation. The repository CI workflow runs the full test suite on Python 3.10, 3.11, and 3.12.
+
+## Limitations and safeguards
+
+- All people, needs, wealth values, and supplies are artificial. No personal or real-world population data is used.
+- A synthetic wealth score exists only to test a deliberately unequal comparator; it is not used by the IAG policy.
+- Vulnerability weights are provisional assumptions, not scientifically validated measures of human worth or entitlement.
+- The model does not prove that IAG is fair, optimal, economically feasible, or democratically legitimate.
+- The model omits substitution, spoilage, storage, production, labour, trade, migration, prices, political influence, household dynamics, and geographic access.
+- Housing is simplified as person-occupancy capacity; real housing requires quality, location, accessibility, household composition, tenure, and duration.
+- Medicine is represented as a generic quantity; real clinical prioritization requires qualified medical protocols and human clinical judgment.
+- The model does not decide legal rights, impose duties, deny real services, or authorize enforcement.
+- Results are sensitive to assumptions, random seed, population composition, and shock design. Publish sensitivity analyses before drawing conclusions.
+
+This prototype is for research and education only. It must not be connected to real eligibility, benefits, healthcare, housing, policing, or other public-service decisions.
