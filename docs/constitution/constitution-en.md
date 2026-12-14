@@ -1,5 +1,5 @@
 # IAG Constitution — Foundational Draft
-**Version 0.5 | December 2026**
+**Version 0.6 | December 2026**
 
 > Research and policy-design proposal for public discussion. This is not an operative constitution, a treaty, legal advice, or a mandate to exercise public authority. It requires independent legal, human-rights, democratic-legitimacy, and technical review.
 
@@ -32,7 +32,7 @@ We affirm the equal dignity, freedom, and rights of every person. We reject soci
 19. Delegated authority must be specific, limited, revocable, and recorded. No general or implied power may be inferred from technical capability.
 
 ## Part IV — Entrenchment, interpretation, and change
-20. The foundational guarantees in Part II and the principles of dignity, equality, due process, accountable public authority, and independent remedy are non-derogable and may not be abolished, suspended, or reduced by amendment, emergency, referendum, vote, contract, or software update.
+20. The entrenched core of the guarantees in Part II—including equal human dignity and legal personhood, freedom of conscience, protection from torture and slavery, the core of equality before the law, the prohibition of arbitrary deprivation of life or liberty, the presumption of innocence, and access to an independent court and effective remedy—may not be abolished, suspended, waived, or reduced by amendment, emergency, referendum, vote, contract, or software update. Other rights may be subject only to limitations expressly permitted by applicable human-rights law and satisfying legality, legitimate purpose, necessity, proportionality, non-discrimination, and independent review; such limitations may never destroy the essence of the right.
 21. Entrenchment does not freeze interpretation or prevent stronger protection. Independent constitutional interpretation may clarify the application of guarantees as society and technology change, provided that it does not diminish their substance.
 22. Structural rules may be amended only through a public, deliberative, evidence-based process with affected-community participation, independent rights review, published reasons, and safeguards against capture.
 23. Ordinary laws and policies may be revised through lawful procedures, transparent evidence, impact assessment, public consultation, and judicial review.
