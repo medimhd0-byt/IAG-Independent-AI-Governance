@@ -65,7 +65,7 @@ Always read adequacy and fairness together. A perfectly equal distribution can s
 
 ## Sensitivity analysis
 
-Run a reproducible grid across five population seeds and three baseline supply levels, with overlapping food, energy, medicine, and housing shocks:
+Run a reproducible grid across five population seeds, three baseline supply levels, and three baseline-first targets (25%, 50%, and 75%), with overlapping food, energy, medicine, and housing shocks:
 
 ~~~bash
 python -m simulations.sensitivity_analysis --population 3000 --months 6
