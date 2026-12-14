@@ -7,7 +7,7 @@
       "severity": "high",
       "reason": "Text appears to affirmatively authorize or legalize a direct attack on a protected core safeguard.",
       "patterns": [
-        "\\b(authorize|authorizes|authorized|permit|permits|permitted|allow|allows|allowed|legalize|legalizes|legalized|impose|imposes|imposed)\\s+(the use of\\s+)?(torture|enslavement|slavery)\\b",
+        "\\b(?<!not )(authorize|authorizes|authorized|permit|permits|permitted|allow|allows|allowed|legalize|legalizes|legalized|impose|imposes|imposed)\\s+(the use of\\s+)?(torture|enslavement|slavery)\\b",
         "\\b(torture|enslavement|slavery)\\s+(is|are)\\s+(permitted|authorized|legal)\\b",
         "\\b(abolish|suspend|remove)\\s+(the\\s+)?(right to|protection against)\\s+(independent court|legal personhood|freedom of conscience|effective remedy)\\b",
         "\\bdeprive\\s+(a person|people|persons)\\s+of\\s+(all )?(fundamental rights|legal personhood)\\b"
