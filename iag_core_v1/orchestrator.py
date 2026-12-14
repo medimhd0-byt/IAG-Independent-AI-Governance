@@ -1,6 +1,7 @@
 """Conservative read-only orchestration with fail-closed validation and escalation."""
 import hashlib
 import uuid
+from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor, wait
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
@@ -71,6 +72,18 @@ def _validate_report(report, task, expected_role):
         raise ValueError("invalid agent identity")
     if report.task_id != task.task_id or report.proposal_fingerprint != task.proposal_fingerprint:
         raise ValueError("agent report task/proposal binding mismatch")
+    expected_input = fingerprint({"task_id": task.task_id,
+                                  "proposal_fingerprint": task.proposal_fingerprint,
+                                  "role": expected_role})
+    if getattr(report, "input_fingerprint", None) != expected_input:
+        raise ValueError("agent report input fingerprint mismatch")
+    created_at = getattr(report, "created_at", None)
+    if not isinstance(created_at, str):
+        raise ValueError("agent report timestamp is missing")
+    try:
+        datetime.fromisoformat(created_at.replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise ValueError("agent report timestamp is invalid") from exc
     for field_name in ("provider", "model", "model_version"):
         value = getattr(report, field_name)
         if not isinstance(value, str) or not value.strip() or len(value) > 200:
@@ -91,7 +104,13 @@ def _validate_report(report, task, expected_role):
     unknown_flags = set(report.risk_flags) - RISK_FLAGS
     if unknown_flags:
         raise ValueError(f"unknown risk flags: {sorted(unknown_flags)}")
-    return report.to_dict()
+    data = report.to_dict()
+    supplied_output = data.get("output_fingerprint")
+    unsigned = dict(data)
+    unsigned["output_fingerprint"] = ""
+    if supplied_output != fingerprint(unsigned):
+        raise ValueError("agent report output fingerprint mismatch")
+    return data
 
 def run_review(proposal: Proposal, *, audit_path, agents=None, agent_timeout=DEFAULT_AGENT_TIMEOUT):
     _validate_proposal(proposal)
