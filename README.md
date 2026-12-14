@@ -82,6 +82,15 @@ The model compares a need-and-vulnerability-based IAG allocation heuristic with 
 
 Arabic drafts are retained alongside the English documents under the corresponding `-ar.md` paths.
 
+## Research, evidence, and multi-agent collaboration
+
+- [AI agent instructions](AGENTS.md) — shared repository-level task, safety, and reporting rules for voluntary AI contributors.
+- [Multi-agent research protocol](docs/multi-agent-research-protocol.md) — workstreams, task handoffs, review, and disagreement handling.
+- [Research foundations — English](docs/research-foundations-en.md)
+- [الأسس البحثية — العربية](docs/research-foundations-ar.md)
+
+External AI agents are not controlled or automatically enlisted by this repository. Contributions remain voluntary, auditable, and subject to human review. Agreement among AI systems is not public consent or legal authority.
+
 ## Project policies
 
 - [Governance](GOVERNANCE.md)
