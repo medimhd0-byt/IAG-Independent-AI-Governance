@@ -12,8 +12,12 @@ A single global governance framework composed of multiple independent AI systems
 
 ## Foundational principles
 
-- Human dignity, fundamental rights, and equality before the law.
-- Non-discrimination and protection of privacy and personal data.
+- Equal human dignity and rights: no person's worth or civic standing is ranked by wealth, office, occupation, origin, or influence.
+- Equality before the law, non-discrimination, and equal access to essential services.
+- Public office is a temporary, accountable duty of service—not a superior human rank or a source of unreviewable privilege.
+- No purchase, inheritance, or concentration of wealth may buy superior legal rights, political weight, or control over public institutions.
+- Non-monetary resource allocation and any transition beyond money-based systems remain open research questions, not assumed solutions.
+- Privacy and personal-data protection.
 - The right to understand and challenge decisions that materially affect a person.
 - Separation of legislative, executive, adjudicative, and oversight functions.
 - Multiple independent systems; no single state, company, individual, or system may monopolize the governing infrastructure.
@@ -22,7 +26,11 @@ A single global governance framework composed of multiple independent AI systems
 - No delegation of lethal decisions to autonomous systems without an appropriate legal basis and institutional and human oversight.
 - Fair distribution of the benefits of automation and protection for workers and future generations.
 
-## Current governance and prototype status\n\nBoth English and Arabic constitutional drafts are now at 0.2. The Arabic text still requires independent legal-language review. The prototype ruleset is versioned separately from the constitutional draft; software checks are not a complete constitutional interpretation.\n\n## Proposed constitutional layers
+## Current governance and prototype status
+
+Both English and Arabic constitutional drafts are now at 0.3. The drafts affirm equal civic standing regardless of wealth or office, define public roles as accountable duties of service, and leave non-monetary economic design open for further research. The Arabic text still requires independent legal-language review. The prototype ruleset is versioned separately from the constitutional draft; software checks are not a complete constitutional interpretation.
+
+## Proposed constitutional layers
 
 1. **Immutable fundamental principles:** cannot be amended, suspended, or repealed.
 2. **Structural constitutional rules:** may be improved only if fundamental principles remain intact.
@@ -35,7 +43,6 @@ Study a narrowly scoped public-procurement transparency pilot using lawful, open
 ## Software prototype
 
 - [Local interactive interface](docs/ui-guide-en.md) — run the Streamlit interface with `streamlit run app.py`.
-
 - [IAG Core 0.3](IAG-CORE.md) — local Python simulation with versioned rule IDs, reviewer disagreement escalation, and hash-chained audit verification.
 - [Prototype Architecture](docs/architecture-en.md) — components, trust boundaries, and future work.
 - [Testing and Validation](docs/testing-en.md) — local and automated test instructions.
