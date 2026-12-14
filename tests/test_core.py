@@ -34,6 +34,13 @@ class CoreReviewTests(unittest.TestCase):
         self.assertEqual(result.reasons, [])
         self.assertFalse(result.disagreement)
 
+    def test_blocking_findings_have_stable_rule_ids(self):
+        proposal = self.valid_proposal()
+        proposal.evidence = []
+        result = review(proposal)
+        self.assertEqual(result.ruleset_id, "IAG-CORE-GUARDRAILS-0.3")
+        self.assertIn("IAG-EVD-001", [item["rule_id"] for item in result.rule_findings])
+
     def test_missing_evidence_is_blocked(self):
         proposal = self.valid_proposal()
         proposal.evidence = []
