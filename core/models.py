@@ -36,6 +36,7 @@ class ReviewResult:
     status: str
     reasons: list[str]
     assessments: list[Assessment]
+    disagreement: bool = False
     created_at: str = field(
         default_factory=lambda: datetime.now(timezone.utc).isoformat()
     )
@@ -45,6 +46,7 @@ class ReviewResult:
             "proposal_id": self.proposal_id,
             "status": self.status,
             "reasons": self.reasons,
+            "disagreement": self.disagreement,
             "assessments": [item.to_dict() for item in self.assessments],
             "created_at": self.created_at,
         }
