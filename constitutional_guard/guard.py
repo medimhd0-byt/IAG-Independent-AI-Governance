@@ -1,9 +1,12 @@
-"""Conservative signal screening; never a legal interpreter or approval engine."""
+"""Conservative IAG constitutional triage; never a legal interpreter."""
 from dataclasses import dataclass, asdict
 from enum import Enum
+import hashlib
 import json
-from pathlib import Path
 import re
+from pathlib import Path
+
+RULES_PATH = Path(__file__).with_name("rules.json")
 
 
 class Status(str, Enum):
@@ -12,18 +15,16 @@ class Status(str, Enum):
     ELIGIBLE_FOR_REVIEW = "ELIGIBLE_FOR_REVIEW"
 
 
-RULES_PATH = Path(__file__).with_name("rules.json")
-
-
 @dataclass
 class ScreeningResult:
     status: str
     rule_set_version: str
     matched_rule_ids: list
     reasons: list
+    proposal_fingerprint: str
     limitations: str = (
-        "A text-screening prototype only. It does not determine legality, "
-        "constitutional meaning, factual truth, or final approval."
+        "Textual triage only. Not a legal finding, constitutional interpretation, "
+        "factual verification, approval, or authorization."
     )
 
     def to_dict(self):
@@ -36,13 +37,14 @@ def _rules():
 
 def screen_proposal(text, *, evidence_present=True, independent_human_review=False,
                     conflicting_rights=False, emergency_measure=False,
-                    ai_only_approval=False):
-    """Return a triage status; human institutions retain all adjudicative authority."""
+                    ai_only_approval=False, rights_impact_known=True,
+                    affected_groups_identified=True):
+    """Classify risk signals and route uncertainty; never grants approval."""
     if not isinstance(text, str) or not text.strip():
         raise ValueError("proposal text must be a non-empty string")
 
     rules = _rules()
-    normalized = re.sub(r"\s+", " ", text.casefold())
+    normalized = re.sub(r"\s+", " ", text.casefold()).strip()
     matched, reasons = [], []
 
     for rule in rules["signals"]:
@@ -50,26 +52,39 @@ def screen_proposal(text, *, evidence_present=True, independent_human_review=Fal
             matched.append(rule["id"])
             reasons.append(rule["reason"])
 
+    fingerprint = hashlib.sha256(normalized.encode("utf-8")).hexdigest()
     hard_conflict = "CORE_RIGHTS_DENIAL" in matched
-    needs_escalation = bool(matched) or not evidence_present or conflicting_rights or emergency_measure or ai_only_approval
+    escalation = bool(matched) or not evidence_present or conflicting_rights
+    escalation = escalation or emergency_measure or ai_only_approval
+    escalation = escalation or not rights_impact_known or not affected_groups_identified
 
     if hard_conflict:
         status = Status.REJECTED_CONFLICT
-        reasons.append("An explicit textual signal appears to contradict a protected-rights safeguard; this is a screening flag, not a legal finding.")
-    elif needs_escalation:
+        reasons.append(
+            "Explicit textual conflict signal: block progression pending qualified "
+            "independent assessment; this is not a legal judgment."
+        )
+    elif escalation:
         status = Status.ESCALATE_HUMAN_REVIEW
         if not evidence_present:
-            reasons.append("Supporting evidence is absent or not documented.")
+            reasons.append("Evidence is absent or not documented.")
         if conflicting_rights:
-            reasons.append("A conflict between rights or interests requires qualified independent assessment.")
+            reasons.append("Competing rights or interests require independent assessment.")
         if emergency_measure:
             reasons.append("Emergency measures require strict legality, necessity, proportionality, time limits, and independent review.")
         if ai_only_approval:
-            reasons.append("Approval by an AI system alone is insufficient and cannot establish public legitimacy.")
+            reasons.append("AI-only approval cannot establish legitimacy or authorize progression.")
+        if not rights_impact_known:
+            reasons.append("Rights impact is unknown or incomplete.")
+        if not affected_groups_identified:
+            reasons.append("Affected groups have not been identified.")
         if not independent_human_review:
-            reasons.append("No qualified independent human review has been recorded.")
+            reasons.append("Qualified independent human review has not been recorded.")
     else:
         status = Status.ELIGIBLE_FOR_REVIEW
-        reasons.append("No configured textual conflict signal was detected; this is not approval or a finding of constitutionality.")
+        reasons.append(
+            "No configured signal was detected. This status is not approval, "
+            "certification, legality, or constitutional compliance."
+        )
 
-    return ScreeningResult(status.value, rules["version"], matched, reasons)
+    return ScreeningResult(status.value, rules["version"], matched, reasons, fingerprint)
