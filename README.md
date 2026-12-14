@@ -121,6 +121,11 @@ IAG has no public mandate, legal status, operational infrastructure, validated g
 
 Research, critique, and practical proposals are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md) before submitting a contribution.
 
-## Language
+## Languages and international access
 
-English is the primary working language of this repository. Arabic drafts are retained for reference and continued bilingual development. Translations should preserve the meaning and safeguards of the source texts.
+English is the current reference language for technical specifications, and Arabic remains a maintained project language. Introductory project overviews are now available in Arabic, French, German, Russian, Spanish, Simplified Chinese, Hindi, Portuguese, Japanese, Bengali, and Indonesian.
+
+- [Multilingual project overview index](docs/translations/README.md)
+- [Language and Translation Policy](docs/language-policy.md)
+
+These are introductory drafts, not complete translations of every repository document. Human native-language and domain review is required before legal, medical, constitutional, or other high-impact use. Translations must preserve rights safeguards, limitations, uncertainty, and the source version. Additional languages can be contributed through the documented review process.
