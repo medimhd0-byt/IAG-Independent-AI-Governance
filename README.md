@@ -34,6 +34,8 @@ Study a narrowly scoped public-procurement transparency pilot using lawful, open
 
 ## Software prototype
 
+- [Local interactive interface](docs/ui-guide-en.md) — run the Streamlit interface with `streamlit run app.py`.
+
 - [IAG Core](IAG-CORE.md) — local Python simulation of multi-role review, constitutional guardrails, and audit logging.
 - [Prototype Architecture](docs/architecture-en.md) — components, trust boundaries, and future work.
 - [Testing and Validation](docs/testing-en.md) — local and automated test instructions.
