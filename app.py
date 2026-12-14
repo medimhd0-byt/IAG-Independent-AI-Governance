@@ -7,14 +7,14 @@ import json
 
 import streamlit as st
 
-from core.audit import append_audit
+from core.audit import append_audit, verify_audit
 from core.engine import review
 from core.models import Proposal
 
 st.set_page_config(page_title="IAG Core", page_icon="⚖️", layout="wide")
 
 st.title("IAG Core")
-st.caption("Independent AI Governance — Research Prototype 0.2")
+st.caption("Independent AI Governance — Research Prototype 0.3")
 st.warning(
     "Research simulation only. This application does not make legal decisions, "
     "authorize public policy, or execute real-world actions."
@@ -106,10 +106,23 @@ if result_data:
             else:
                 st.write("No concern recorded by this reviewer.")
 
+    st.subheader("Constitutional rules triggered")
+    if result_data.get("rule_findings"):
+        for finding in result_data["rule_findings"]:
+            st.write("- **" + finding["rule_id"] + "** (" + finding["severity"] + "): " + finding["message"])
+    else:
+        st.write("No blocking rule was triggered by this limited ruleset.")
+    st.write("**Ruleset:**", result_data.get("ruleset_id", "legacy"))
     st.subheader("Audit record")
     st.code(json.dumps(result_data, indent=2), language="json")
+    audit_check = verify_audit()
+    if audit_check["valid"]:
+        st.success("Local audit chain verified: " + str(audit_check["entries"]) + " entries.")
+    else:
+        st.error("Audit integrity check failed: " + audit_check["error"])
     st.caption(
-        "The local JSONL audit file is editable and is not tamper-proof. "
+        "Hash chaining is tamper-evident, not tamper-proof. A privileged person "
+        "could rewrite the entire file. Keep independent backups for stronger assurance. "
         "Do not enter personal, confidential, or sensitive information."
     )
     if st.session_state.get("audit_path"):
