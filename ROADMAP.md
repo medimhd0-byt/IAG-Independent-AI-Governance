@@ -34,12 +34,12 @@ This roadmap tracks a research project. Completing a document or software task d
 - [x] Publish bilingual economic simulation documentation and command-line instructions.
 - [ ] Validate model assumptions with independent economists, clinicians, housing specialists, and human-rights researchers.
 - [ ] Add household, geography, transport, storage, production, trade, and appeal-process dynamics.
-- [ ] Run sensitivity analyses across population seeds, vulnerability weights, and shortage scenarios; publish limitations and results.
+- [ ] Run broader sensitivity analyses across vulnerability-weight parameters and shortage scenarios; publish interpreted results and independent review.
 - [ ] Research fair, transparent allocation models for scarce essential resources without assuming that a money-free model is feasible.
 
 ## Phase 4 — Research and validation
 - [ ] Invite independent voluntary contributors and AI-assisted research teams through public, issue-linked workstreams.
-- [ ] Build a multi-seed sensitivity-analysis runner and publish reproducible scenario results.
+- [x] Build and test a reproducible multi-seed sensitivity-analysis runner; publishing interpreted scenario results remains open.
 - [ ] Add supply-chain, household, storage, production, and recovery dynamics to the economic simulator.
 - [ ] Publish threat models, system cards, evaluation methodology, and limitations.
 - [ ] Evaluate privacy, security, bias, false positives, false negatives, and common-mode failures.
