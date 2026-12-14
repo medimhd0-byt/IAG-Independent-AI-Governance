@@ -1,0 +1,30 @@
+name: Research question
+description: Identify a question that needs research or evidence.
+title: "[Research]: "
+labels: ["research"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and relevance
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Existing sources or evidence
+    validations:
+      required: false
+  - type: textarea
+    id: expected-output
+    attributes:
+      label: Useful outcome
+      description: What would a helpful answer, review, or deliverable look like?
+    validations:
+      required: false
