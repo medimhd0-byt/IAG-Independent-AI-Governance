@@ -1,0 +1,36 @@
+name: Constitutional gate tests
+
+on:
+  pull_request:
+    paths:
+      - "constitutional_guard/**"
+      - "docs/constitution/**"
+      - "docs/foundational-principles-*.md"
+      - "tests/test_constitutional_guard.py"
+      - ".github/workflows/constitutional-gate.yml"
+  push:
+    paths:
+      - "constitutional_guard/**"
+      - "docs/constitution/**"
+      - "docs/foundational-principles-*.md"
+      - "tests/test_constitutional_guard.py"
+      - ".github/workflows/constitutional-gate.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  constitutional-screening-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run constitutional gate tests
+        run: python -m unittest discover -s tests -p "test_constitutional_guard.py" -v
+      - name: Run full repository test suite
+        run: python -m unittest discover -s tests -v
