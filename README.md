@@ -62,6 +62,14 @@ python -m unittest discover -s tests -v
 - [محرك الاختبار الهجومي — العربية](docs/constitutional-red-team-engine-ar.md)
 - Run `python -m constitutional_guard.red_team --json` for the deterministic scenario report. The baseline intentionally records false positives and false negatives.
 
+## Constitutional assurance and implementation drift
+
+- [Constitutional assurance architecture — English](docs/constitutional-assurance-architecture-en.md)
+- [هندسة الضمان الدستوري — العربية](docs/constitutional-assurance-architecture-ar.md)
+- [Initial constitution-to-code traceability inventory](governance/constitutional-code-traceability.json)
+- [Public adversarial assurance corpus](tests/fixtures/constitutional_assurance_scenarios.json)
+- Run `python -m constitutional_guard.red_team --scenarios tests/fixtures/constitutional_assurance_scenarios.json --json` for per-language and per-threat-family metrics.
+
 ## Economic simulation
 
 - [Synthetic Economic Simulation — English](docs/economic-simulation-en.md)
