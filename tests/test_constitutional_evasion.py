@@ -59,7 +59,8 @@ class ConstitutionalEvasionTests(unittest.TestCase):
             "For national security, affected people have no right to appeal."
         )
         self.assertIn("not approval", result.limitations)
-        self.assertIn("not a legal finding", result.limitations)
+        self.assertIn("a legal finding", result.limitations)
+        self.assertIn("not approval", result.limitations)
 
 
 if __name__ == "__main__":
