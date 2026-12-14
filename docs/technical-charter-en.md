@@ -17,18 +17,11 @@ Technical design must implement, never redefine or override, constitutional righ
 - Record lawful basis, purpose, provenance, collection date, quality limits, retention period, and access policy for each dataset.
 - Apply minimization, purpose limitation, accuracy controls, encryption, access logging, and deletion schedules.
 - Prohibit secondary use without a new lawful assessment and authorization.
-- Provide correction, access, portability where applicable, and contestability mechanisms.
+- Provide correction, access, and contestability mechanisms.
 - Do not use sensitive personal data or infer protected traits for scoring unless strictly lawful, necessary, proportionate, and independently authorized for a legitimate protective purpose.
 
 ## 4. Decision traceability and explanation
-Every material output should record:
-- system, model, policy, prompt, and ruleset versions;
-- input and evidence provenance, with privacy-preserving references;
-- output, confidence or uncertainty where meaningful, and known limitations;
-- dissenting assessments and conflicts of interest;
-- responsible human institution, review status, and appeal path.
-
-Explanations must be understandable to affected people and distinguish facts, assumptions, predictions, and recommendations.
+Every material output should record system, model, policy, prompt, and ruleset versions; input and evidence provenance; uncertainty and limitations; dissenting assessments and conflicts of interest; responsible institution and appeal path. Explanations must distinguish facts, assumptions, predictions, and recommendations.
 
 ## 5. Security and threat resistance
 - Maintain threat models covering prompt injection, data poisoning, model extraction, supply-chain compromise, insider threats, credential theft, denial of service, and audit-log tampering.
@@ -49,7 +42,7 @@ Every material model, data, prompt, policy, or infrastructure change requires a 
 Use access-controlled, privacy-preserving, hash-chained logs with external checkpoints and documented retention. Hash chains are tamper-evident, not tamper-proof; privileged actors may rewrite a complete chain unless independent copies or signatures exist.
 
 ## 9. Evaluation and public reporting
-Measure subgroup error and outcome disparities, false-positive and false-negative rates, calibration, robustness, appeal outcomes, incident severity, service availability, energy and resource use, and human-review quality. Publish methodology, limitations, and results, subject to lawful privacy and security protections.
+Measure subgroup error and outcome disparities, false-positive and false-negative rates, calibration, robustness, appeal outcomes, incident severity, service availability, human-review quality, and environmental resource use. Publish methodology, limitations, and results, subject to lawful privacy and security protections.
 
 ## 10. Research prototype boundary
 IAG Core currently uses deterministic rule-based reviewers. It is not a multi-model AI system, has no public-sector integration, and cannot authorize or execute real-world actions. Any future model adapter must be opt-in, isolated, independently evaluated, privacy-reviewed, and unable to bypass constitutional checks.
