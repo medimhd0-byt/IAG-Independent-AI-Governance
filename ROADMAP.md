@@ -51,6 +51,7 @@ This roadmap tracks a research project. Completing a document or software task d
 ## Phase 4 — Research and validation
 - [x] Publish bilingual open-collaboration and project-continuity guidance, including voluntary AI participation and license-compliant mirrors.
 - [x] Add a scheduled source snapshot workflow with checksums and 90-day GitHub Actions artifact retention; independent external mirrors remain to be established.
+- [x] Create a dated preservation branch as an additional in-repository reference point; it is not an off-site backup.
 - [ ] Invite independent voluntary contributors and AI-assisted research teams through public, issue-linked workstreams.
 - [x] Build and test a reproducible multi-seed sensitivity-analysis runner; publishing interpreted scenario results remains open.
 - [ ] Add supply-chain, household, storage, production, and recovery dynamics to the economic simulator.
