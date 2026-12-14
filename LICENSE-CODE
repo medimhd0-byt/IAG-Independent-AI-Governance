@@ -1,0 +1,49 @@
+MIT License
+
+Copyright (c) 2026 IAG project contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+SCOPE AND EXCLUSIONS
+
+This license applies only to original software source code and executable
+configuration files in this repository that are owned by the IAG project
+contributors granting this license, including:
+
+- app.py
+- core/
+- simulations/
+- examples/
+- tests/, except where a file states otherwise
+- .github/workflows/
+- pyproject.toml and requirements.txt
+
+The constitutional_guard/ directory is also MIT-licensed; see
+constitutional_guard/LICENSE for its existing package-specific notice.
+This file does not expand the license of any material that a contributor does
+not own or is not authorized to license.
+
+This license does not apply to documentation, policy drafts, translations,
+research text, or other non-software content, which remain under the separate
+repository-level LICENSE (CC BY 4.0), unless a file states otherwise.
+It does not apply to third-party code, dependencies, trademarks, datasets,
+quoted material, or other third-party content. Such material remains subject
+to its own license, permissions, attribution, and terms. No third-party
+software is relicensed by this notice.
+
+Contributions submitted after this notice are licensed under MIT only where
+the contributor has the rights to grant that license and the contribution
+terms permit it. Contributors must identify third-party material and preserve
+its applicable notices.
