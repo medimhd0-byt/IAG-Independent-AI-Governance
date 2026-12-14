@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "status": "initial_traceability_inventory_not_independent_verification",
+  "entries": [
+    {
+      "id": "RIGHTS-APPEAL",
+      "safeguard": "Effective human appeal and remedy",
+      "constitutional_sources": [
+        "docs/constitution/constitution-en.md",
+        "docs/foundational-principles-en.md"
+      ],
+      "implementation": [
+        "constitutional_guard/guard.py"
+      ],
+      "tests": [
+        "tests/test_constitutional_guard.py"
+      ],
+      "gap": "No production appeal workflow or runtime deployment verification is demonstrated."
+    },
+    {
+      "id": "NO-AI-ONLY",
+      "safeguard": "No AI-only final rights decision or approval",
+      "constitutional_sources": [
+        "docs/constitution/constitution-en.md"
+      ],
+      "implementation": [
+        "constitutional_guard/guard.py"
+      ],
+      "tests": [
+        "tests/test_constitutional_guard.py"
+      ],
+      "gap": "Screening flags AI-only approval only when caller supplies the parameter; no integrated production enforcement is demonstrated."
+    },
+    {
+      "id": "AUDIT-CHAIN",
+      "safeguard": "Detect ordinary audit-record modification and chain breaks",
+      "constitutional_sources": [
+        "docs/constitutional-screening-en.md"
+      ],
+      "implementation": [
+        "constitutional_guard/audit.py"
+      ],
+      "tests": [
+        "tests/test_constitutional_guard.py"
+      ],
+      "gap": "No independent signed external checkpoints; privileged full-file rewrite and truncation cannot be ruled out."
+    },
+    {
+      "id": "TEXT-TRIAGE",
+      "safeguard": "Conservative lexical screening and escalation",
+      "constitutional_sources": [
+        "docs/constitutional-screening-en.md"
+      ],
+      "implementation": [
+        "constitutional_guard/guard.py",
+        "constitutional_guard/rules.json"
+      ],
+      "tests": [
+        "tests/test_constitutional_guard.py",
+        "tests/test_constitutional_assurance.py"
+      ],
+      "gap": "Lexical patterns do not provide semantic, legal, multilingual, or factual interpretation."
+    },
+    {
+      "id": "ADVERSARIAL-TESTS",
+      "safeguard": "Expose known evasion and language coverage gaps",
+      "constitutional_sources": [
+        "docs/constitutional-assurance-architecture-en.md"
+      ],
+      "implementation": [
+        "constitutional_guard/red_team.py"
+      ],
+      "tests": [
+        "tests/test_constitutional_assurance.py"
+      ],
+      "gap": "Public synthetic corpus is small and not blind; scenario labels are provisional."
+    },
+    {
+      "id": "HUMAN-REVIEW",
+      "safeguard": "Independent review before consequential progression",
+      "constitutional_sources": [
+        "docs/independent-constitutional-validation-protocol-en.md"
+      ],
+      "implementation": [],
+      "tests": [],
+      "gap": "A protocol is documented; external reviewers and an operational independent appeal process have not been established."
+    },
+    {
+      "id": "DEPLOYMENT-PARITY",
+      "safeguard": "Deployed software must match reviewed constitutional requirements",
+      "constitutional_sources": [
+        "docs/constitutional-assurance-architecture-en.md"
+      ],
+      "implementation": [],
+      "tests": [],
+      "gap": "No deployment attestation, runtime conformance monitor, or production environment is demonstrated."
+    }
+  ]
+}
