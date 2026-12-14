@@ -1,0 +1,7 @@
+# Human review ownership hints; branch protection must be enabled separately.
+# A CODEOWNERS entry does not by itself require approval.
+ /docs/constitution/ @medimhd0-byt
+ /docs/foundational-principles-*.md @medimhd0-byt
+ /constitutional_guard/ @medimhd0-byt
+ /tests/test_constitutional_guard.py @medimhd0-byt
+ /.github/workflows/constitutional-gate.yml @medimhd0-byt
