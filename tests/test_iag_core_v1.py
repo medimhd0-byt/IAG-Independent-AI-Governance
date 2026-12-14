@@ -136,6 +136,17 @@ class IAGCoreV1Tests(unittest.TestCase):
     def test_dashboard_rejects_path_traversal(self):
         with self.assertRaises(ValueError): _safe_ledger_path(self.root, "../secrets.jsonl")
         with self.assertRaises(ValueError): _safe_ledger_path(self.root, "/etc/passwd")
+    def test_sensitive_personal_data_blocks_adapter_dispatch(self):
+        class MustNotRun:
+            role = ROLES[0]
+            def analyze(self, task): raise AssertionError("sensitive proposal must not be dispatched")
+        agents=[DeterministicDemoAgent(r) for r in ROLES]
+        agents[0]=MustNotRun()
+        result=run_review(self.valid_proposal(contains_sensitive_personal_data=True),
+                          audit_path=self.audit, agents=agents)
+        self.assertEqual(result.status,"HUMAN_REVIEW_REQUIRED")
+        self.assertEqual(result.agent_reports,[])
+        self.assertTrue(any("Sensitive personal data" in x for x in result.escalation_reasons))
     def test_oversized_input_rejected(self):
         with self.assertRaises(ValueError):
             run_review(self.valid_proposal(text="x"*20001), audit_path=self.audit)
