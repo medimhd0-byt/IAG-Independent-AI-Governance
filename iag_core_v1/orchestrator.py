@@ -95,7 +95,7 @@ def run_review(proposal: Proposal, *, audit_path, agents=None):
         agent_reports=reports,
         escalation_reasons=reasons,
         limitations=[
-            "No result is approval, legal advice, constitutional certification, or authorization.",
+            "A result is not approval, legal advice, constitutional certification, or authorization.",
             "Deterministic demo adapters are question-generating fixtures, not AI agents.",
             "Evidence references are not independently verified by this local prototype.",
             "A clean triage result means only that configured checks found no escalation signal.",
