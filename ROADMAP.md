@@ -19,6 +19,7 @@ This roadmap tracks a research project. Completion of a documentation task does 
 - [x] Add local JSON Lines audit output.
 - [x] Add unit tests and a GitHub Actions test workflow.
 - [x] Record reviewer disagreement and escalate it to human review.
+- [x] Add a local interactive Streamlit interface for proposal review and audit display.
 - [ ] Add versioned constitutional rules and rule identifiers to every result.
 - [ ] Add evidence provenance, quality, and source metadata.
 - [ ] Add tamper-evident audit export and documented retention controls.
