@@ -28,7 +28,7 @@ A single global governance framework composed of multiple independent AI systems
 
 ## Current governance and prototype status
 
-Both English and Arabic constitutional drafts are now at 0.3. The drafts affirm equal civic standing regardless of wealth or office, define public roles as accountable duties of service, and leave non-monetary economic design open for further research. The Arabic text still requires independent legal-language review. The prototype ruleset is versioned separately from the constitutional draft; software checks are not a complete constitutional interpretation.
+Both English and Arabic constitutional drafts are now at 0.4. The technical charter is at draft 0.3. The drafts affirm equal civic standing regardless of wealth or office, define public roles as accountable duties of service, and leave non-monetary economic design open for further research. The Arabic text still requires independent legal-language review. The prototype ruleset is versioned separately from the constitutional draft; software checks are not a complete constitutional interpretation.
 
 ## Proposed constitutional layers
 
@@ -53,6 +53,19 @@ Run locally with Python 3.10+:
 python -m examples.demo
 python -m unittest discover -s tests -v
 ```
+
+## Economic simulation
+
+- [Synthetic Economic Simulation — English](docs/economic-simulation-en.md)
+- [المحاكاة الاقتصادية الاصطناعية — العربية](docs/economic-simulation-ar.md)
+
+Run a 3,000-person, 12-month synthetic simulation with the Python standard library:
+
+~~~bash
+python -m simulations.run_simulation
+~~~
+
+The model compares a need-and-vulnerability-based IAG allocation heuristic with equal-weight and deliberately inequitable wealth-weighted comparators. It is a deterministic research model, not an AI system or a real-world decision tool.
 
 ## Documentation
 
