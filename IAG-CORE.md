@@ -1,46 +1,59 @@
-# IAG Core — Prototype 0.1
+# IAG Core — Research Prototype 0.3
 
-IAG Core is a local Python simulation of a multi-role review process. It combines deterministic reviewers, a small constitutional policy gate, and a local JSON Lines audit log.
+IAG Core is a local Python simulation of a multi-role review process. It combines deterministic reviewers, versioned constitutional guardrails, and a hash-chained local JSON Lines audit log.
 
 ## What it demonstrates
-
 - Three transparent, deterministic review roles: rights, safety, and transparency.
-- A separate constitutional guardrail check.
-- Explicit outcomes and reasons.
-- A local audit log for experiments.
-- Unit tests for blocking conditions and audit serialization.
-- A GitHub Actions workflow for repeatable tests.
+- A separate constitutional blocking gate with stable rule identifiers.
+- A ruleset version attached to every review result.
+- Explicit outcomes, reasons, disagreement escalation, and reviewer assessments.
+- A local audit chain with integrity verification.
+- Unit tests for blocking conditions, reviewer disagreement, serialization, and audit tampering.
 
 ## What it does not do
-
 - It does not contain autonomous, learning, or independent AI models.
-- It does not connect to the internet or external AI APIs.
+- It does not connect to external AI APIs or execute real-world actions.
 - It does not enact laws, control infrastructure, or make public decisions.
 - It does not establish that a proposal is lawful, fair, safe, or constitutionally valid.
-- A clear result means only that this small demonstration did not detect issues within its limited rules.
+- A clear result means only that this limited demonstration did not detect issues within its current rules.
 
-## Requirements
+## Requirements and commands
 
-Python 3.10 or later. No third-party packages are required.
+Python 3.10 or later. The core and test suite use only the Python standard library.
 
-## Run the demonstration
-
-From the repository root:
+Run the demonstration:
 
 ```bash
 python -m examples.demo
 ```
 
-The example writes a local audit entry to `data/audit.jsonl`.
-
-## Run tests
+Run tests:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-See [Testing and Validation](docs/testing-en.md) and [Prototype Architecture](docs/architecture-en.md).
+Run the optional local interface:
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Versioned constitutional guardrails
+
+The current prototype ruleset is `IAG-CORE-GUARDRAILS-0.3`. Findings carry stable IDs, including:
+- `IAG-GOV-001`: real-world execution is outside the prototype scope.
+- `IAG-RGT-001`: a documented human-rights impact assessment is required.
+- `IAG-PAR-001`: affected groups must be identified.
+- `IAG-EVD-001`: evidence or an explicit research reference is required.
+
+These are narrow software checks, not a complete interpretation of the Constitution. Passing them is not approval or legal authorization.
+
+## Audit integrity
+
+Audit entries are linked using SHA-256 hashes. `verify_audit()` detects changed records and broken links. This is tamper-evident, not tamper-proof: a privileged person could rewrite the complete file and recompute the chain. Stronger assurance requires independently controlled signed checkpoints or replicated storage. The current writer is intended for single-process local research, not concurrent production workloads.
 
 ## Safety boundary
 
-The prototype has no real-world action executor. Any proposal requesting real-world execution is blocked. A simulation result is never an authorization or a substitute for qualified human, legal, and institutional review.
+The prototype has no real-world action executor. Any proposal requesting real-world execution is blocked. A simulation result is never authorization or a substitute for qualified human, legal, and institutional review.
