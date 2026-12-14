@@ -2,19 +2,7 @@ name: Constitutional gate tests
 
 on:
   pull_request:
-    paths:
-      - "constitutional_guard/**"
-      - "docs/constitution/**"
-      - "docs/foundational-principles-*.md"
-      - "tests/test_constitutional_guard.py"
-      - ".github/workflows/constitutional-gate.yml"
   push:
-    paths:
-      - "constitutional_guard/**"
-      - "docs/constitution/**"
-      - "docs/foundational-principles-*.md"
-      - "tests/test_constitutional_guard.py"
-      - ".github/workflows/constitutional-gate.yml"
   workflow_dispatch:
 
 permissions:
