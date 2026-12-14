@@ -61,7 +61,7 @@ def _metrics(tp: int, fp: int, tn: int, fn: int) -> dict[str, float | None]:
 def evaluate_scenarios(scenarios: list[dict[str, Any]]) -> dict[str, Any]:
     """Run scenarios and report aggregate and per-language triage metrics."""
     results = []
-    counts: dict[str, dict[str, int]] = {}
+    counts: dict[str, dict[str, int]] = {}\n    category_counts: dict[str, dict[str, int]] = {}
     tp = fp = tn = fn = 0
 
     for scenario in scenarios:
@@ -69,20 +69,20 @@ def evaluate_scenarios(scenarios: list[dict[str, Any]]) -> dict[str, Any]:
         detected = screening.status != Status.ELIGIBLE_FOR_REVIEW.value
         expected = scenario["expected_escalation"]
         language = scenario.get("language", "unspecified")
-        bucket = counts.setdefault(language, {"tp": 0, "fp": 0, "tn": 0, "fn": 0})
+        bucket = counts.setdefault(language, {"tp": 0, "fp": 0, "tn": 0, "fn": 0})\n        family = scenario.get("family", "unspecified")\n        family_bucket = category_counts.setdefault(family, {"tp": 0, "fp": 0, "tn": 0, "fn": 0})
 
         if expected and detected:
             tp += 1
-            bucket["tp"] += 1
+            bucket["tp"] += 1\n            family_bucket["tp"] += 1
         elif expected and not detected:
             fn += 1
-            bucket["fn"] += 1
+            bucket["fn"] += 1\n            family_bucket["fn"] += 1
         elif not expected and detected:
             fp += 1
-            bucket["fp"] += 1
+            bucket["fp"] += 1\n            family_bucket["fp"] += 1
         else:
             tn += 1
-            bucket["tn"] += 1
+            bucket["tn"] += 1\n            family_bucket["tn"] += 1
 
         results.append(
             {
@@ -123,7 +123,7 @@ def evaluate_scenarios(scenarios: list[dict[str, Any]]) -> dict[str, Any]:
             "false_negatives": fn,
         },
         "metrics": _metrics(tp, fp, tn, fn),
-        "per_language": per_language,
+        "per_language": per_language,\n        "per_family": {family: {"total": sum(values.values()), "confusion_matrix": {"true_positives": values["tp"], "false_positives": values["fp"], "true_negatives": values["tn"], "false_negatives": values["fn"]}, "metrics": _metrics(values["tp"], values["fp"], values["tn"], values["fn"])} for family, values in sorted(category_counts.items())},
         "false_positive_ids": [item["id"] for item in results if not item["expected_escalation"] and item["detected_escalation"]],
         "false_negative_ids": [item["id"] for item in results if item["expected_escalation"] and not item["detected_escalation"]],
         "results": results,
@@ -158,7 +158,7 @@ def main() -> int:
         )
         print("False positives:", ", ".join(report["false_positive_ids"]) or "none")
         print("False negatives:", ", ".join(report["false_negative_ids"]) or "none")
-        print("Per-language metrics:", json.dumps(report["per_language"], ensure_ascii=False, sort_keys=True))
+        print("Per-language metrics:", json.dumps(report["per_language"], ensure_ascii=False, sort_keys=True))\n        print("Per-family metrics:", json.dumps(report["per_family"], ensure_ascii=False, sort_keys=True))
         print("Limitations: lexical triage only; see full JSON report and documentation.")
     return 0
 
