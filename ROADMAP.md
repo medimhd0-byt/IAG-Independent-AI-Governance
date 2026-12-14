@@ -27,6 +27,7 @@ This roadmap tracks a research project. Completing a document or software task d
 - [ ] Conduct multilingual public consultation and publish responses to criticism.
 - [ ] Obtain independent review of constitutional and institutional drafts.
 - [ ] Develop measurable safeguards against wealth-based political influence and privilege.
+- [x] Publish a rights-based fair resource allocation research framework in English and Arabic.
 - [ ] Research fair, transparent allocation models for scarce essential resources without assuming that a money-free model is feasible.
 
 ## Phase 4 — Research and validation
