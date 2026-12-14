@@ -27,7 +27,7 @@ This roadmap tracks a research project. Completing a document or software task d
 - [ ] Define appointment, funding, removal, and conflict-of-interest rules for independent oversight.
 - [ ] Define enforceable appeal deadlines, remedies, and interim relief.
 - [x] Publish introductory project overviews in 18 languages (Arabic, English, French, German, Russian, Spanish, Simplified Chinese, Hindi, Portuguese, Japanese, Bengali, Indonesian, Italian, Turkish, Korean, Vietnamese, Urdu, and Swahili); establish a translation review policy.
-- [ ] Expand translations to the full constitutional, technical, and research documentation with qualified human review.
+- [x] Publish the first shared governance glossary in English, Arabic, French, German, and Spanish.\n- [ ] Expand translations to the full constitutional, technical, and research documentation with qualified human review.
 - [ ] Conduct multilingual public consultation and publish responses to criticism.
 - [ ] Obtain independent review of constitutional and institutional drafts.
 - [ ] Develop measurable safeguards against wealth-based political influence and privilege.
