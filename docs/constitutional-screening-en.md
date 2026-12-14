@@ -1,4 +1,4 @@
-# Constitutional Gate and Auditable Screening — 0.2.1
+# Constitutional Gate and Auditable Screening — 0.2.2
 
 ## Scope
 The gate is a conservative, versioned triage prototype. It is not a legal interpreter and does not prove that a proposal or code change is constitutional. It records a SHA-256 fingerprint of submitted text, not the raw text, and emits stable rule IDs, reasons, and a ruleset version.
