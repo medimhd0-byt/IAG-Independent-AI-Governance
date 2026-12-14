@@ -118,6 +118,15 @@ Arabic drafts are retained alongside the English documents under the correspondi
 
 External AI agents are not controlled or automatically enlisted by this repository. Contributions remain voluntary, auditable, and subject to human review. Agreement among AI systems is not public consent or legal authority.
 
+## Independent multidisciplinary review
+
+- [Independent review framework — English](docs/independent-review-framework-en.md)
+- [إطار المراجعة المستقلة متعددة التخصصات — العربية](docs/independent-review-framework-ar.md)
+- [Independent review report template](docs/review-report-template.md)
+- [Independent review request issue template](.github/ISSUE_TEMPLATE/independent-review-request.md)
+
+This is a proposed repository procedure, not an established review board. No external expert participation or endorsement is implied. AI-generated assessments do not count as independent human reviews, and repository acceptance does not confer legal validity or public legitimacy.
+
 ## Project policies
 
 - [Governance](GOVERNANCE.md)
