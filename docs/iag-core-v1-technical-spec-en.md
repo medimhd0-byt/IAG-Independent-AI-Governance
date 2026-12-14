@@ -172,3 +172,27 @@ E. Legal, privacy, security, accessibility, and institutional review before any 
 ## 19. Disclaimer
 
 IAG Core v1 is an experimental research and educational tool. It does not provide legal advice, certify constitutional compliance, determine facts conclusively, or authorize real-world decisions. Consequential decisions remain with legally accountable human institutions under applicable law and effective remedies.
+
+
+## 20. Implementation status — remediation branch
+
+The following status applies only to the code in the IAG Core v1 review-remediation branch. It must not be read as a production assurance claim.
+
+| Capability | Current status |
+|---|---|
+| Constitutional preflight before adapter dispatch | Implemented for configured textual guard signals and explicit metadata flags |
+| Required role coverage and duplicate-role rejection | Implemented |
+| Task and proposal binding, input/output fingerprints, timestamp parsing, bounded field validation | Implemented for the local adapter contract; does not prove truthfulness |
+| Adapter wait timeout and exception escalation | Implemented as a bounded wait; Python threads cannot be forcibly terminated and may continue running |
+| Risk-flag and dissent escalation | Implemented; any configured flag or non-empty dissent escalates, never majority-overruled |
+| Evidence URI syntax checks | Partial; references are not fetched, authenticated, or fact-checked |
+| Human review | Not an authenticated review queue; current function records a self-declared research note only |
+| Dashboard | Read-only local audit viewer; confines selectable files to configured audit directory and verifies hash chain |
+| Audit concurrency | Exclusive local lock for cooperating local processes; stale locks fail closed after timeout; not a distributed or production database |
+| Real independent AI agents | Not implemented; deterministic fixtures only |
+| Model prompt-injection resistance | Not established; no real model adapter or tool execution path is included |
+| Evidence registry, appeal workflow, reviewer identity/qualification verification | Planned, not implemented |
+
+### Mandatory safe-use boundary
+
+The prototype is intended for local research with synthetic or public material. Do not expose the dashboard to an untrusted network, place sensitive personal data in proposals or logs, or use results to accuse, rank, exclude, punish, allocate services, or make decisions about individuals. Before any real model adapter is added, implement authenticated access, privacy filtering, provider governance, robust process isolation, external security review, and a separately governed human review workflow.
