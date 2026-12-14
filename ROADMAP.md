@@ -8,6 +8,7 @@ This roadmap tracks a research project. Completing a document or software task d
 - [x] Create a public repository and publish English and Arabic foundational drafts.
 - [x] Publish project, technical, accountability, pilot, risk, and governance documents.
 - [ ] Independent legal, human-rights, democratic-legitimacy, and technical review.
+- [x] Publish a proposed bilingual multidisciplinary review framework, reviewer report template, and review-request issue template; actual independent participation remains open.
 - [x] Publish a bilingual foundational-principles and entrenchment protocol as a non-regression design commitment.
 - [x] Narrow AI rights-monitoring to privacy-preserving support and referral; prohibit AI from creating binding social duties.
 - [x] Clarify the distinction between an entrenched core of rights and narrowly permitted, lawful, proportionate limitations on the exercise of other rights.
@@ -39,6 +40,7 @@ This roadmap tracks a research project. Completing a document or software task d
 - [x] Publish the first shared governance glossary in English, Arabic, French, German, and Spanish.\n- [ ] Expand translations to the full constitutional, technical, and research documentation with qualified human review.
 - [ ] Conduct multilingual public consultation and publish responses to criticism.
 - [ ] Obtain independent review of constitutional and institutional drafts.
+- [ ] Recruit qualified, genuinely independent reviewers and affected-community participants; disclose conflicts and preserve dissent.
 - [ ] Develop measurable safeguards against wealth-based political influence and privilege.
 - [x] Publish a rights-based fair resource allocation research framework in English and Arabic.
 - [x] Build a reproducible synthetic economy simulator for food, energy, medicine, and housing shortages, with comparative allocation policies and unit tests.
