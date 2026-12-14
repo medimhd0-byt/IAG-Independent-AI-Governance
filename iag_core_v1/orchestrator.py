@@ -103,6 +103,8 @@ def _validate_report(report, task, expected_role):
             raise ValueError("invalid finding classification")
         if not isinstance(finding.evidence_refs, list) or not isinstance(finding.limitations, list):
             raise ValueError("invalid finding evidence/limitations")
+        if any(not isinstance(ref, str) or ref not in task.evidence_refs for ref in finding.evidence_refs):
+            raise ValueError("finding cites evidence not supplied in the task envelope")
     for field_name in ("risk_flags", "questions", "dissent"):
         values = getattr(report, field_name)
         if not isinstance(values, list) or len(values) > 100 or any(not isinstance(v, str) or len(v) > MAX_STRING for v in values):
@@ -155,7 +157,7 @@ def run_review(proposal: Proposal, *, audit_path, agents=None, agent_timeout=DEF
         reasons.append("Agent configuration is missing or exceeds the supported limit.")
     else:
         roles = [getattr(agent, "role", None) for agent in selected]
-        if len(set(roles)) != len(roles) or set(roles) != set(ROLES):
+        if any(not isinstance(role, str) for role in roles) or len(set(roles)) != len(roles) or set(roles) != set(ROLES):
             reasons.append("Required role coverage is incomplete or contains duplicate roles.")
         if guard["status"] != "ELIGIBLE_FOR_REVIEW" or reasons:
             reasons.append("Adapters were not called because preflight safeguards require escalation.")
@@ -188,6 +190,9 @@ def run_review(proposal: Proposal, *, audit_path, agents=None, agent_timeout=DEF
                 missing = sorted(set(ROLES) - set(by_role))
                 reasons.append("Required role responses missing: " + ", ".join(missing) + ".")
             reports = [by_role[role] for role in ROLES if role in by_role]
+            agent_ids = [item["agent_id"] for item in reports]
+            if len(agent_ids) != len(set(agent_ids)):
+                reasons.append("Agent identity is reused across roles; functional plurality cannot be assumed.")
 
     status = "HUMAN_REVIEW_REQUIRED" if reasons else "RESEARCH_TRIAGE_ONLY"
     bundle = ReviewBundle(
